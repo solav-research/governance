@@ -3,7 +3,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 0.2  
+**Version:** 0.3  
 **Status:** Active Development  
 **Established:** 2026-12-04
 
@@ -83,11 +83,19 @@ Previous versions shall be preserved when practical to maintain a transparent re
 
 ## 8. Current Development Stage
 
-SOLAV Research & Publishing Initiative is currently in its initial establishment and documentation phase.
+SOLAV Research & Publishing Initiative is in its initial establishment and documentation phase.
 
-The documents listed above represent the planned documentation architecture. They are not yet adopted organizational policies.
+The Founding Charter (SOLAV-001), Version 0.1, has been published as a Public Review Draft and remains open for public review. It has not yet been formally adopted.
 
-The Founding Charter (SOLAV-001) is the first foundational document developed under this register and is currently published as a Public Review Draft (Version 0.1). It remains open for public review and has not yet been formally adopted.
+The public review invitation is available through the official GitHub Issues page:
+
+https://github.com/solav-research/governance/issues/1
+
+The governance repository README provides direct access to the Founding Charter, the Document Register, and the public review process.
+
+Feedback received during the public review shall be considered and documented as part of the Charter's development.
+
+The Founding Charter shall undergo review and revision before any formal adoption decision.
 
 ---
 
