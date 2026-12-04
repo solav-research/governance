@@ -1,0 +1,96 @@
+
+# SOLAV Research & Publishing Initiative
+## Document Register
+
+**Document ID:** SOLAV-DR-001  
+**Version:** 0.1  
+**Status:** Initial Planning  
+**Established:** 2026-12-04
+
+---
+
+## 1. Purpose
+
+This register provides the central inventory and development roadmap for the foundational documents, governance framework, and operational policies of SOLAV Research & Publishing Initiative.
+
+It is intended to maintain consistency, transparency, accountability, and continuity throughout the development of the initiative.
+
+## 2. Document Status Definitions
+
+Every document shall have one of the following statuses:
+
+- **PLANNED:** Identified but not yet drafted.
+- **DRAFT:** Currently being developed.
+- **UNDER REVIEW:** Subject to review and revision.
+- **APPROVED:** Formally adopted by the initiative.
+- **SUPERSEDED:** Replaced by a later approved version.
+
+A document shall not be considered an adopted policy merely because it appears in this register.
+
+## 3. Foundational Documents
+
+| ID | Document | Status |
+|---|---|---|
+| SOLAV-001 | Founding Charter | PLANNED |
+| SOLAV-002 | Governance Framework | PLANNED |
+| SOLAV-003 | Mission, Vision and Core Values | PLANNED |
+
+## 4. Research and Scholarly Communication
+
+| ID | Document | Status |
+|---|---|---|
+| SOLAV-004 | Open Research and Scholarly Communication Framework | PLANNED |
+| SOLAV-005 | Research Submission and Assessment Policy | PLANNED |
+| SOLAV-006 | Editorial and Peer Review Policy | PLANNED |
+| SOLAV-007 | Research Integrity and Publication Ethics Policy | PLANNED |
+| SOLAV-008 | Authorship, Contributions and AI Use Policy | PLANNED |
+
+## 5. Rights, Transparency and Community
+
+| ID | Document | Status |
+|---|---|---|
+| SOLAV-009 | Copyright, Licensing and Reuse Policy | PLANNED |
+| SOLAV-010 | Privacy and Data Stewardship Policy | PLANNED |
+| SOLAV-011 | Conflicts of Interest, Funding and Transparency Policy | PLANNED |
+| SOLAV-012 | Complaints, Appeals, Corrections and Retractions Policy | PLANNED |
+| SOLAV-013 | Community Guidelines and Accessibility Policy | PLANNED |
+
+## 6. Development Principles
+
+The development of all documents shall follow these principles:
+
+1. Consistency across all policies and public statements.
+2. Intellectual, editorial and operational independence.
+3. Open and equitable access to scholarly communication.
+4. Scientific integrity and responsible research practices.
+5. Transparency in decisions, procedures and revisions.
+6. Respect for authors, contributors, readers and their rights.
+7. Sustainable, digital-first and cost-free operations wherever practicable.
+8. Adaptability and long-term institutional continuity.
+
+## 7. Document Control
+
+Each formal document shall have:
+
+- A unique document identifier.
+- A version number.
+- An approval status.
+- An effective date, where applicable.
+- A revision history.
+- A link to its current authoritative version.
+
+Previous versions shall be preserved when practical to maintain a transparent record of changes.
+
+## 8. Current Development Stage
+
+SOLAV Research & Publishing Initiative is currently in its initial establishment and documentation phase.
+
+The documents listed above represent the planned documentation architecture. They are not yet adopted organizational policies.
+
+The Founding Charter shall be the first formal document developed and reviewed under this register.
+
+---
+
+**SOLAV Research & Publishing Initiative**
+
+*Advancing open research and scholarly communication.*
