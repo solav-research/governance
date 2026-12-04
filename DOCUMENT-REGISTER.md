@@ -3,8 +3,8 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 0.1  
-**Status:** Initial Planning  
+**Version:** 0.2  
+**Status:** Active Development  
 **Established:** 2026-12-04
 
 ---
@@ -31,7 +31,7 @@ A document shall not be considered an adopted policy merely because it appears i
 
 | ID | Document | Status |
 |---|---|---|
-| SOLAV-001 | Founding Charter | PLANNED |
+SOLAV-001 | [Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | UNDER REVIEW
 | SOLAV-002 | Governance Framework | PLANNED |
 | SOLAV-003 | Mission, Vision and Core Values | PLANNED |
 
@@ -87,7 +87,7 @@ SOLAV Research & Publishing Initiative is currently in its initial establishment
 
 The documents listed above represent the planned documentation architecture. They are not yet adopted organizational policies.
 
-The Founding Charter shall be the first formal document developed and reviewed under this register.
+The Founding Charter (SOLAV-001) is the first foundational document developed under this register and is currently published as a Public Review Draft (Version 0.1). It remains open for public review and has not yet been formally adopted.
 
 ---
 
