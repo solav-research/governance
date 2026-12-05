@@ -1,11 +1,13 @@
 
 # SOLAV Research & Publishing Initiative
+
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 0.3  
+**Version:** 0.4  
 **Status:** Active Development  
-**Established:** 2026-12-04
+**Established:** 2026-12-04  
+**Last Updated:** 2026-12-05
 
 ---
 
@@ -22,18 +24,18 @@ Every document shall have one of the following statuses:
 - **PLANNED:** Identified but not yet drafted.
 - **DRAFT:** Currently being developed.
 - **UNDER REVIEW:** Subject to review and revision.
-- **APPROVED:** Formally adopted by the initiative.
+- **APPROVED / ADOPTED:** Formally adopted by the initiative and currently authoritative within its scope.
 - **SUPERSEDED:** Replaced by a later approved version.
 
 A document shall not be considered an adopted policy merely because it appears in this register.
 
 ## 3. Foundational Documents
 
-| ID | Document | Status |
-|---|---|---|
-SOLAV-001 | [Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | UNDER REVIEW
-| SOLAV-002 | Governance Framework | PLANNED |
-| SOLAV-003 | Mission, Vision and Core Values | PLANNED |
+| ID | Document | Version | Status | Date |
+|---|---|---|---|---|
+| SOLAV-001 | [Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | 0.1 | UNDER REVIEW | 2026-12-04 |
+| SOLAV-002 | [Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | 1.0 | APPROVED / ADOPTED | 2026-12-05 |
+| SOLAV-003 | Mission, Vision and Core Values | — | PLANNED | — |
 
 ## 4. Research and Scholarly Communication
 
@@ -87,11 +89,15 @@ SOLAV Research & Publishing Initiative is in its initial establishment and docum
 
 The Founding Charter (SOLAV-001), Version 0.1, has been published as a Public Review Draft and remains open for public review. It has not yet been formally adopted.
 
+The Governance Framework (SOLAV-002), Version 1.0, has been formally adopted and is effective as of 5 December 2026. Its current authoritative version is available here:
+
+[ SOLAV-002 — Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md)
+
 The public review invitation is available through the official GitHub Issues page:
 
 https://github.com/solav-research/governance/issues/1
 
-The governance repository README provides direct access to the Founding Charter, the Document Register, and the public review process.
+This public review process applies exclusively to the Founding Charter (SOLAV-001). The Governance Framework (SOLAV-002) is adopted and is not part of the Founding Charter's public review process.
 
 Feedback received during the public review shall be considered and documented as part of the Charter's development.
 
