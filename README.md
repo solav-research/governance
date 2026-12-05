@@ -1,3 +1,4 @@
+
 # SOLAV Research & Publishing Initiative
 
 **Foundational documents, governance framework, and public policies.**
@@ -14,13 +15,25 @@ The Founding Charter establishes the identity, purpose, vision, values, principl
 
 **Current status:** Open for public review. Not yet formally adopted.
 
+## Governance Framework
+
+**[SOLAV-002 — Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md)**
+
+<sub>Version 1.0 · Approved / Adopted · 5 December 2026</sub>
+
+The Governance Framework establishes SOLAV's governance principles, roles and responsibilities, decision-making arrangements, accountability mechanisms, and organizational continuity safeguards.
+
+**Current status:** Formally adopted and effective.
+
 ## Public Review & Feedback
 
-The Founding Charter is currently open for public review. Researchers, independent scholars, academics, and interested members of the public are welcome to examine the document, submit comments, identify potential improvements, and contribute constructive feedback.
+The Founding Charter (SOLAV-001) is currently open for public review. Researchers, independent scholars, academics, and interested members of the public are welcome to examine the document, submit comments, identify potential improvements, and contribute constructive feedback.
 
 **[Participate in the Public Review](https://github.com/solav-research/governance/issues/1)**
 
-All constructive feedback is welcome, including critical observations and alternative suggestions. Submissions will be reviewed and considered as part of the initiative's foundational development process.
+This public review process applies to the Founding Charter (SOLAV-001). The Governance Framework (SOLAV-002) has been formally adopted.
+
+All constructive feedback on the Founding Charter is welcome, including critical observations and alternative suggestions. Submissions will be reviewed and considered as part of the initiative's foundational development process.
 
 ## Document Register
 
