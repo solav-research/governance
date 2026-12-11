@@ -2,9 +2,13 @@
 # Founding Charter
 
 **Document ID:** SOLAV-001  
-**Version:** 0.1  
-**Status:** PUBLIC REVIEW DRAFT  
+**Document Type:** Foundational Charter  
+**Classification:** PUBLIC  
+**Version:** 0.2  
+**Status:** UNDER REVIEW  
+**Review Stage:** Public Review  
 **Prepared:** 4 December 2026  
+**Last Updated:** 6 December 2026  
 **Adoption Date:** Not yet adopted
 
 ---
@@ -41,7 +45,7 @@ SOLAV is an independent, non-commercial, voluntary, and digitally oriented resea
 
 Its purpose is intellectual, educational, scientific, and public-benefit oriented rather than the pursuit or distribution of commercial profit.
 
-The initiative is not established as a conventional commercial publishing business, nor is its identity defined by the operation of any single journal, platform, or publication.
+The initiative is not established as a conventional commercial publishing business, nor is its identity defined by the operation of any single platform or publication.
 
 ### 1.3. Institutional and Legal Status
 
@@ -204,6 +208,8 @@ SOLAV welcomes contributions across geographical, linguistic, disciplinary, and 
 The initiative seeks to encourage participation by researchers and knowledge contributors from diverse backgrounds and scholarly traditions.
 
 Its commitment to linguistic openness does not imply that every publication, program, or service will support every language at all times. Supported languages and applicable submission, review, and publication arrangements shall be determined according to the available editorial, linguistic, technical, and scholarly capacity of each activity.
+
+Where a work is submitted in a language that is not readily accessible to the reviewers available for the relevant activity, the submitting author remains responsible for cooperating in arrangements that make the work reasonably accessible for review. Such arrangements may include providing an appropriate translation, coordinating suitable language assistance, or agreeing on another workable review arrangement, subject to the capacity and requirements of the relevant programme. SOLAV's commitment to linguistic openness does not guarantee review capacity in every language, and submissions remain subject to the same substantive standards of scholarly quality, ethics, and fair assessment.
 
 SOLAV shall encourage multilingual communication, accessible research dissemination, and the development of cross-language scholarly collaboration wherever practicable.
 
@@ -401,7 +407,7 @@ SOLAV may develop, expand, reorganize, or introduce new activities in response t
 
 Possible activities may include:
 
-- Independent scholarly journals.
+- Independent scholarly publishing initiatives.
 - Open research and preprint repositories.
 - Research data and software repositories.
 - Multidisciplinary research projects.
@@ -525,7 +531,12 @@ Its credibility must instead be earned through the quality of its work, the inte
 **Document control**
 
 - Document ID: SOLAV-001
-- Version: 0.1
-- Status: Public Review Draft
+- Document Type: Foundational Charter
+- Classification: PUBLIC
+- Version: 0.2
+- Status: UNDER REVIEW
+- Review Stage: Public Review
+- Last Updated: 6 December 2026
 - Adoption Date: Not yet adopted
-- Supersedes: None
+- Revision Note: Version 0.2 clarifies the submitting author's responsibility for reviewer accessibility and review coordination where a submission is not readily accessible to available reviewers.
+- Supersedes: Version 0.1 (historical public review draft)
