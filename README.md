@@ -1,4 +1,3 @@
-
 # SOLAV Research & Publishing Initiative
 
 **Foundational documents, governance framework, and public policies.**
@@ -9,7 +8,7 @@ This repository contains the foundational documentation and governance framework
 
 **[SOLAV-001 — Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md)**
 
-<sub>Version 0.1 · Public Review Draft · 4 December 2026</sub>
+<sub>Version 0.2 · UNDER REVIEW · Public Review · 6 December 2026</sub>
 
 The Founding Charter establishes the identity, purpose, vision, values, principles, and long-term direction of SOLAV.
 
@@ -19,7 +18,7 @@ The Founding Charter establishes the identity, purpose, vision, values, principl
 
 **[SOLAV-002 — Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md)**
 
-<sub>Version 1.0 · Approved / Adopted · 5 December 2026</sub>
+<sub>Version 1.0 · APPROVED · Adopted 5 December 2026</sub>
 
 The Governance Framework establishes SOLAV's governance principles, roles and responsibilities, decision-making arrangements, accountability mechanisms, and organizational continuity safeguards.
 
