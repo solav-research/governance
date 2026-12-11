@@ -28,6 +28,12 @@ The Governance Framework sets out SOLAV's governance principles, responsibilitie
 
 **Current status:** Formally adopted and effective from 11 December 2026, following founding-team consultation and consensus. During Phase I, the Founder & Initial Initiative Coordinator issues the final adoption decision after confirming that the required consultation and consensus have been reached. Appropriately attributable digital records are accepted; physical signatures are not required.
 
+## Complaints and Appeals
+
+For complaints or appeals concerning SOLAV's activities, governance, or procedures, contact **solav.complaints@tuta.io**.
+
+Please avoid sending passwords, authentication or recovery codes, private keys, or unnecessary highly sensitive personal information. Email should not be assumed to provide end-to-end encryption in every configuration. Complaints concerning the Founder will be handled through an appropriate non-conflicted arrangement; the Founder will not assess or decide the merits of such a complaint.
+
 ## Document Register
 
 **[View the Document Register](DOCUMENT-REGISTER.md)**
