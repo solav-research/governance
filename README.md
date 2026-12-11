@@ -22,11 +22,11 @@ The public review was closed on 11 December 2026. No comments were submitted thr
 
 **[SOLAV-002 — Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md)**
 
-<sub>Version 1.0 · APPROVED IN PRINCIPLE — FORMAL ADOPTION PENDING</sub>
+<sub>Version 1.0 · APPROVED / ADOPTED · Effective 11 December 2026</sub>
 
-The Governance Framework sets out the proposed governance principles, responsibilities, decision-making arrangements, accountability mechanisms, and continuity safeguards.
+The Governance Framework sets out SOLAV's governance principles, responsibilities, decision-making arrangements, accountability mechanisms, and continuity safeguards.
 
-**Current status:** Its substantive sections have completed review and received section-level approval. Formal initial adoption remains pending completion and documentation of the written affirmative assent required by Section 15.6(E). Until then, it is not represented as a formally adopted framework.
+**Current status:** Formally adopted and effective from 11 December 2026, following founding-team consultation and consensus. During Phase I, the Founder & Initial Initiative Coordinator issues the final adoption decision after confirming that the required consultation and consensus have been reached. Appropriately attributable digital records are accepted; physical signatures are not required.
 
 ## Document Register
 

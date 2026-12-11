@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 0.5  
+**Version:** 0.6  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-11
@@ -36,7 +36,7 @@ A document shall not be considered an adopted policy merely because it appears i
 | ID | Document | Version | Status | Date |
 |---|---|---|---|---|
 | SOLAV-001 | [Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | 1.0 | APPROVED / ADOPTED | 2026-12-11 |
-| SOLAV-002 | [Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | 1.0 | APPROVED IN PRINCIPLE — FORMAL ADOPTION PENDING | — |
+| SOLAV-002 | [Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | 1.0 | APPROVED / ADOPTED | 2026-12-11 |
 | SOLAV-003 | Mission, Vision and Core Values Supplement | — | DEFERRED | — |
 
 ## 4. Research and Scholarly Communication
@@ -91,7 +91,7 @@ SOLAV Research & Publishing Initiative is in its initial establishment and docum
 
 The Founding Charter (SOLAV-001), Version 1.0, was formally adopted on 11 December 2026 and is effective from that date. The public review has concluded; the official review issue received no comments and was closed on 11 December 2026.
 
-The Governance Framework (SOLAV-002), Version 1.0, has completed substantive section-level review and received approval in principle. Its formal initial adoption remains pending because the current adoption record does not yet evidence the written affirmative assent of the Founder and all four initial functional coordinators required by Section 15.6(E). It must not be represented as formally adopted or effective until that requirement is completed and documented.
+The Governance Framework (SOLAV-002), Version 1.0, was formally adopted and became effective on 11 December 2026 following founding-team consultation and consensus. During Phase I, the Founder & Initial Initiative Coordinator issues the final adoption decision after confirming that the required consultation and consensus have been reached. Appropriately attributable digital consultation records are accepted; physical signatures are not required.
 
 A separate Mission, Vision and Core Values document (SOLAV-003) is deferred because those foundational matters are already addressed in SOLAV-001. A separate document may be reconsidered if a distinct practical need arises.
 
@@ -113,6 +113,7 @@ The Governance Framework remains available here as a document approved in princi
 |---|---|---|
 | 0.4 | 5 December 2026 | Previous register edition. |
 | 0.5 | 11 December 2026 | Reconciled the Founding Charter's adopted status, corrected the Governance Framework's formal-adoption status, and deferred the separate mission/vision/values supplement because its substance is already covered by SOLAV-001. |
+| 0.6 | 11 December 2026 | Recorded the formal adoption of SOLAV-002 and aligned the register with the clarified Phase I digital consultation and founder-led final adoption process. |
 
 ---
 

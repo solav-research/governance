@@ -2,11 +2,11 @@
 
 **Document ID:** SOLAV-002  
 **Version:** 1.0  
-**Status:** APPROVED IN PRINCIPLE — FORMAL ADOPTION PENDING  
+**Status:** APPROVED / ADOPTED  
 **Substantive Review:** Completed  
-**Formal Adoption Date:** Not yet adopted  
-**Effective Date:** Not yet effective as a formally adopted framework  
-**Status Note:** The fifteen sections have undergone substantive review and section-level approval. The written affirmative assent required from the Founder and all four initial functional coordinators under Section 15.6(E) is not evidenced in the current adoption record. The Framework must not be represented as formally adopted until that requirement is completed and documented.
+**Adoption Date:** 11 December 2026  
+**Effective Date:** 11 December 2026  
+**Approval Authority:** Founder & Initial Initiative Coordinator, following founding-team consultation and consensus
 
 ---
 
@@ -3199,7 +3199,7 @@ The process shall seek a reasoned consensus rather than rely automatically on nu
 
 Where material disagreement remains unresolved, the proposed amendment shall not be treated as adopted or implemented. The existing approved provision shall remain in force.
 
-This general consensus procedure is subject to the special and controlling founder-safeguard requirements in Section 15.7. It shall not replace, dilute, or bypass the founder's informed written consent requirement or the enhanced decision threshold established there.
+The special requirements in Section 15.7 apply where a proposed amendment would materially reduce the protections afforded to the founder's active coordinating role. They do not impose those enhanced requirements on ordinary material governance amendments that do not materially reduce those protections.
 
 ### D. Foundational Charter Amendments
 
@@ -3211,11 +3211,15 @@ The process shall include a documented explanation, examination of the implicati
 
 A document shall be marked APPROVED only after the applicable approval procedure has been completed and the adoption decision has been documented.
 
-During Phase I, the initial adoption of the complete SOLAV-002 Governance Framework requires documented consensus of the Founder and all founding functional coordinators then serving. For the initial founding team, this means the Founder and the coordinators responsible for Administrative and Operations Coordination, Policy and Scholarly Standards Coordination, Research Programmes and Projects Coordination, and Digital Infrastructure and Technical Coordination. Each participant's affirmative assent shall be recorded in writing, either in one collective record or in linked written confirmations. Silence, non-response, attendance at a discussion, or prior approval of individual sections shall not constitute assent.
+During Phase I, the initial adoption of the complete SOLAV-002 Governance Framework shall be preceded by meaningful consultation with the Founder and all founding functional coordinators then serving. For the initial founding team, this means the Founder and the coordinators responsible for Administrative and Operations Coordination, Policy and Scholarly Standards Coordination, Research Programmes and Projects Coordination, and Digital Infrastructure and Technical Coordination. The process shall seek a reasoned consensus on the complete document.
 
-The adoption record shall identify the exact document title and version, adoption and effective dates, the participating roles, the consensus decision, any declared reservations (or state that none were recorded), and the person responsible for maintaining the authoritative copy. The record shall not claim individual signatures that were not actually provided.
+Consultation and agreement may take place in person or through appropriate digital means, including email, authenticated messaging accounts, collaborative document comments, or online meetings. Digital confirmations and records are valid for this internal governance purpose; physical signatures, a single collective document, and the use of any particular platform are not required. The method used should be proportionate, reasonably attributable to the participant, and capable of being retained or accurately summarized in the internal record.
 
-The adoption record should identify the adopted version, the effective date where applicable, and the authority or process through which adoption occurred.
+Following consultation and confirmation that a consensus has been reached, the Founder & Initial Initiative Coordinator shall have authority to issue the final adoption decision on behalf of the initiative during Phase I. The Founder shall record that consultation occurred, that consensus was reached, the version adopted, any reservations reported (or that none were reported), and the adoption and effective dates. The Founder is responsible for maintaining the authoritative adoption record. This final decision authority does not permit the Founder to misstate disagreement as consensus or to bypass any specific safeguard elsewhere in this Framework.
+
+Silence or non-response alone shall not be treated as agreement. Prior approval of individual sections may form part of the consultation history, but the Founder must be satisfied that the complete consolidated version was considered and that no unresolved material objection remained before issuing the adoption decision.
+
+The adoption record shall identify the exact document title and version, adoption and effective dates, the participating roles, the consensus decision, any declared reservations (or state that none were reported), and the person responsible for maintaining the authoritative copy. It shall not claim individual signatures or specific digital confirmations that were not actually provided.
 
 As SOLAV progresses through its governance stages, approval and adoption arrangements may become more structured while remaining consistent with the foundational principles established in this Framework.
 
@@ -3371,9 +3375,11 @@ This section shall be interpreted in a manner that enables responsible developme
 - Document Type: Governance Framework
 - Classification: PUBLIC
 - Version: 1.0
-- Status: APPROVED IN PRINCIPLE — FORMAL ADOPTION PENDING
+- Status: APPROVED / ADOPTED
 - Substantive Review: Completed
-- Formal Adoption Date: Not yet adopted
-- Effective Date: Not yet effective as a formally adopted framework
-- Adoption Requirement Outstanding: Written affirmative assent of the Founder and all four initial functional coordinators, as required by Section 15.6(E).
-- Status Note: This status correction does not reject the substantive work or alter the text of the Framework. It distinguishes section-level approval from completion of the formal initial-adoption requirement.
+- Adoption Date: 11 December 2026
+- Effective Date: 11 December 2026
+- Approval Authority: Founder & Initial Initiative Coordinator, following founding-team consultation and consensus.
+- Approval Method: Appropriately attributable digital consultation records are accepted; physical signatures are not required.
+- Adoption Record: SOLAV-DEC-003 in the internal Decision Log.
+
