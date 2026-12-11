@@ -2,9 +2,11 @@
 
 **Document ID:** SOLAV-002  
 **Version:** 1.0  
-**Status:** APPROVED / ADOPTED  
-**Adoption date:** 5 December 2026  
-**Effective date:** 5 December 2026
+**Status:** APPROVED IN PRINCIPLE — FORMAL ADOPTION PENDING  
+**Substantive Review:** Completed  
+**Formal Adoption Date:** Not yet adopted  
+**Effective Date:** Not yet effective as a formally adopted framework  
+**Status Note:** The fifteen sections have undergone substantive review and section-level approval. The written affirmative assent required from the Founder and all four initial functional coordinators under Section 15.6(E) is not evidenced in the current adoption record. The Framework must not be represented as formally adopted until that requirement is completed and documented.
 
 ---
 
@@ -3359,3 +3361,19 @@ SOLAV shall remain open to innovation, organizational learning, and responsible 
 ---
 
 This section shall be interpreted in a manner that enables responsible development, protects founding commitments, preserves historical integrity, and ensures that changes to SOLAV's governance and documentation remain transparent, justified, and accountable.
+
+
+---
+
+**Document control**
+
+- Document ID: SOLAV-002
+- Document Type: Governance Framework
+- Classification: PUBLIC
+- Version: 1.0
+- Status: APPROVED IN PRINCIPLE — FORMAL ADOPTION PENDING
+- Substantive Review: Completed
+- Formal Adoption Date: Not yet adopted
+- Effective Date: Not yet effective as a formally adopted framework
+- Adoption Requirement Outstanding: Written affirmative assent of the Founder and all four initial functional coordinators, as required by Section 15.6(E).
+- Status Note: This status correction does not reject the substantive work or alter the text of the Framework. It distinguishes section-level approval from completion of the formal initial-adoption requirement.

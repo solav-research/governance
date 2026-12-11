@@ -4,12 +4,14 @@
 **Document ID:** SOLAV-001  
 **Document Type:** Foundational Charter  
 **Classification:** PUBLIC  
-**Version:** 0.2  
-**Status:** UNDER REVIEW  
-**Review Stage:** Public Review  
+**Version:** 1.0  
+**Status:** APPROVED / ADOPTED  
 **Prepared:** 4 December 2026  
-**Last Updated:** 6 December 2026  
-**Adoption Date:** Not yet adopted
+**Last Updated:** 11 December 2026  
+**Adoption Date:** 11 December 2026  
+**Effective Date:** 11 December 2026  
+**Approval Authority:** Founder & Initial Initiative Coordinator, following consultation with the founding team  
+**Founding Team Consultation:** Completed during the week preceding 11 December 2026
 
 ---
 
@@ -533,10 +535,14 @@ Its credibility must instead be earned through the quality of its work, the inte
 - Document ID: SOLAV-001
 - Document Type: Foundational Charter
 - Classification: PUBLIC
-- Version: 0.2
-- Status: UNDER REVIEW
-- Review Stage: Public Review
-- Last Updated: 6 December 2026
-- Adoption Date: Not yet adopted
-- Revision Note: Version 0.2 clarifies the submitting author's responsibility for reviewer accessibility and review coordination where a submission is not readily accessible to available reviewers.
-- Supersedes: Version 0.1 (historical public review draft)
+- Version: 1.0
+- Status: APPROVED / ADOPTED
+- Prepared: 4 December 2026
+- Last Updated: 11 December 2026
+- Adoption Date: 11 December 2026
+- Effective Date: 11 December 2026
+- Approval Authority: Founder & Initial Initiative Coordinator, following consultation with the founding team
+- Public Review: Closed on 11 December 2026; no comments were submitted through the official public review issue.
+- Founding Team Consultation: Completed during the week preceding 11 December 2026.
+- Revision Note: First formally adopted edition. Version 1.0 carries forward the substantive text of Version 0.2 following completion of public review and founding-team consultation. No substantive public comments were received.
+- Supersedes: Version 0.2 (Public Review Draft; 6 December 2026), which superseded Version 0.1.

@@ -4,10 +4,10 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 0.4  
+**Version:** 0.5  
 **Status:** Active Development  
 **Established:** 2026-12-04  
-**Last Updated:** 2026-12-05
+**Last Updated:** 2026-12-11
 
 ---
 
@@ -24,7 +24,9 @@ Every document shall have one of the following statuses:
 - **PLANNED:** Identified but not yet drafted.
 - **DRAFT:** Currently being developed.
 - **UNDER REVIEW:** Subject to review and revision.
+- **APPROVED IN PRINCIPLE — FORMAL ADOPTION PENDING:** The substantive content has completed review or received preliminary approval, but one or more mandatory formal-adoption requirements remain outstanding. It is not yet authoritative as an adopted document.
 - **APPROVED / ADOPTED:** Formally adopted by the initiative and currently authoritative within its scope.
+- **DEFERRED:** Deliberately postponed and not required for the current stage; it may be reconsidered when a defined need arises.
 - **SUPERSEDED:** Replaced by a later approved version.
 
 A document shall not be considered an adopted policy merely because it appears in this register.
@@ -33,9 +35,9 @@ A document shall not be considered an adopted policy merely because it appears i
 
 | ID | Document | Version | Status | Date |
 |---|---|---|---|---|
-| SOLAV-001 | [Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | 0.1 | UNDER REVIEW | 2026-12-04 |
-| SOLAV-002 | [Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | 1.0 | APPROVED / ADOPTED | 2026-12-05 |
-| SOLAV-003 | Mission, Vision and Core Values | — | PLANNED | — |
+| SOLAV-001 | [Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | 1.0 | APPROVED / ADOPTED | 2026-12-11 |
+| SOLAV-002 | [Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | 1.0 | APPROVED IN PRINCIPLE — FORMAL ADOPTION PENDING | — |
+| SOLAV-003 | Mission, Vision and Core Values Supplement | — | DEFERRED | — |
 
 ## 4. Research and Scholarly Communication
 
@@ -87,21 +89,30 @@ Previous versions shall be preserved when practical to maintain a transparent re
 
 SOLAV Research & Publishing Initiative is in its initial establishment and documentation phase.
 
-The Founding Charter (SOLAV-001), Version 0.1, has been published as a Public Review Draft and remains open for public review. It has not yet been formally adopted.
+The Founding Charter (SOLAV-001), Version 1.0, was formally adopted on 11 December 2026 and is effective from that date. The public review has concluded; the official review issue received no comments and was closed on 11 December 2026.
 
-The Governance Framework (SOLAV-002), Version 1.0, has been formally adopted and is effective as of 5 December 2026. Its current authoritative version is available here:
+The Governance Framework (SOLAV-002), Version 1.0, has completed substantive section-level review and received approval in principle. Its formal initial adoption remains pending because the current adoption record does not yet evidence the written affirmative assent of the Founder and all four initial functional coordinators required by Section 15.6(E). It must not be represented as formally adopted or effective until that requirement is completed and documented.
 
-[ SOLAV-002 — Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md)
+A separate Mission, Vision and Core Values document (SOLAV-003) is deferred because those foundational matters are already addressed in SOLAV-001. A separate document may be reconsidered if a distinct practical need arises.
 
-The public review invitation is available through the official GitHub Issues page:
+The public review invitation has been closed. Its historical record remains available at:
 
 https://github.com/solav-research/governance/issues/1
 
-This public review process applies exclusively to the Founding Charter (SOLAV-001). The Governance Framework (SOLAV-002) is adopted and is not part of the Founding Charter's public review process.
+The authoritative current version of the Founding Charter is available here:
 
-Feedback received during the public review shall be considered and documented as part of the Charter's development.
+[ SOLAV-001 — Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md)
 
-The Founding Charter shall undergo review and revision before any formal adoption decision.
+The Governance Framework remains available here as a document approved in principle, pending formal adoption:
+
+[ SOLAV-002 — Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md)
+
+## 9. Revision History
+
+| Version | Date | Revision |
+|---|---|---|
+| 0.4 | 5 December 2026 | Previous register edition. |
+| 0.5 | 11 December 2026 | Reconciled the Founding Charter's adopted status, corrected the Governance Framework's formal-adoption status, and deferred the separate mission/vision/values supplement because its substance is already covered by SOLAV-001. |
 
 ---
 
