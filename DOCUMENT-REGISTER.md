@@ -103,7 +103,7 @@ The authoritative current version of the Founding Charter is available here:
 
 [ SOLAV-001 — Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md)
 
-The Governance Framework remains available here as a document approved in principle, pending formal adoption:
+The authoritative current version of the adopted Governance Framework is available here:
 
 [ SOLAV-002 — Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md)
 
