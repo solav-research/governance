@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 0.8  
+**Version:** 0.9  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-14
@@ -54,7 +54,7 @@ A document shall not be considered an adopted policy merely because it appears i
 | ID | Document | Status |
 |---|---|---|
 | SOLAV-009 | Copyright, Licensing and Reuse Policy | PLANNED |
-| SOLAV-010 | [Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-14 |
+| SOLAV-010 | [Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) (Version 1.0) | APPROVED / ADOPTED — Effective 2026-12-14 |
 | SOLAV-011 | Conflicts of Interest, Funding and Transparency Policy | PLANNED |
 | SOLAV-012 | Complaints, Appeals, Corrections and Retractions Policy | PLANNED |
 | SOLAV-013 | Community Guidelines and Accessibility Policy | PLANNED |
@@ -115,6 +115,7 @@ The Privacy and Data Stewardship Policy (SOLAV-010), Version 1.0, was approved a
 
 | Version | Date | Revision |
 |---|---|---|
+| 0.9 | 14 December 2026 | Corrected the SOLAV-010 inventory row so it conforms to the three-column table and retains the policy's version, adoption status, and effective date. |
 | 0.4 | 5 December 2026 | Previous register edition. |
 | 0.5 | 11 December 2026 | Reconciled the Founding Charter's adopted status, corrected the Governance Framework's formal-adoption status, and deferred the separate mission/vision/values supplement because its substance is already covered by SOLAV-001. |
 | 0.8 | 14 December 2026 | Corrected the revision-history line break following the SOLAV-010 adoption entry. |
