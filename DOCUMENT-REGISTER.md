@@ -4,10 +4,10 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 0.6  
+**Version:** 0.7  
 **Status:** Active Development  
 **Established:** 2026-12-04  
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-14
 
 ---
 
@@ -54,7 +54,7 @@ A document shall not be considered an adopted policy merely because it appears i
 | ID | Document | Status |
 |---|---|---|
 | SOLAV-009 | Copyright, Licensing and Reuse Policy | PLANNED |
-| SOLAV-010 | Privacy and Data Stewardship Policy | PLANNED |
+| SOLAV-010 | [Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-14 |
 | SOLAV-011 | Conflicts of Interest, Funding and Transparency Policy | PLANNED |
 | SOLAV-012 | Complaints, Appeals, Corrections and Retractions Policy | PLANNED |
 | SOLAV-013 | Community Guidelines and Accessibility Policy | PLANNED |
@@ -107,13 +107,17 @@ The authoritative current version of the adopted Governance Framework is availab
 
 [ SOLAV-002 — Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md)
 
+
+
+The Privacy and Data Stewardship Policy (SOLAV-010), Version 1.0, was approved and adopted on 14 December 2026. It establishes a jurisdiction-neutral privacy baseline and requires activity-specific review before new or materially changed activities collect or process personal information.
+
 ## 9. Revision History
 
 | Version | Date | Revision |
 |---|---|---|
 | 0.4 | 5 December 2026 | Previous register edition. |
 | 0.5 | 11 December 2026 | Reconciled the Founding Charter's adopted status, corrected the Governance Framework's formal-adoption status, and deferred the separate mission/vision/values supplement because its substance is already covered by SOLAV-001. |
-| 0.6 | 11 December 2026 | Recorded the formal adoption of SOLAV-002 and aligned the register with the clarified Phase I digital consultation and founder-led final adoption process. |
+| 0.7 | 14 December 2026 | Added SOLAV-010 — Privacy and Data Stewardship Policy, Version 1.0, as APPROVED / ADOPTED and recorded its effective date. |\n| 0.6 | 11 December 2026 | Recorded the formal adoption of SOLAV-002 and aligned the register with the clarified Phase I digital consultation and founder-led final adoption process. |
 
 ---
 
