@@ -28,6 +28,14 @@ The Governance Framework sets out SOLAV's governance principles, responsibilitie
 
 **Current status:** Formally adopted and effective from 11 December 2026, following founding-team consultation and consensus. During Phase I, the Founder & Initial Initiative Coordinator issues the final adoption decision after confirming that the required consultation and consensus have been reached. Appropriately attributable digital records are accepted; physical signatures are not required.
 
+## Privacy and Data Stewardship
+
+**[SOLAV-010 — Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md)**
+
+<sub>Version 1.0 · APPROVED / ADOPTED · Effective 14 December 2026</sub>
+
+The Policy establishes SOLAV's jurisdiction-neutral principles for data minimization, confidentiality, responsible handling of personal information, retention and disposal, cookies and tracking, and activity-specific privacy readiness.
+
 ## Complaints and Appeals
 
 For complaints or appeals concerning SOLAV's activities, governance, or procedures, contact **solav.complaints@tuta.io**.
