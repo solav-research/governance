@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 0.7  
+**Version:** 0.8  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-14
@@ -117,7 +117,9 @@ The Privacy and Data Stewardship Policy (SOLAV-010), Version 1.0, was approved a
 |---|---|---|
 | 0.4 | 5 December 2026 | Previous register edition. |
 | 0.5 | 11 December 2026 | Reconciled the Founding Charter's adopted status, corrected the Governance Framework's formal-adoption status, and deferred the separate mission/vision/values supplement because its substance is already covered by SOLAV-001. |
-| 0.7 | 14 December 2026 | Added SOLAV-010 — Privacy and Data Stewardship Policy, Version 1.0, as APPROVED / ADOPTED and recorded its effective date. |\n| 0.6 | 11 December 2026 | Recorded the formal adoption of SOLAV-002 and aligned the register with the clarified Phase I digital consultation and founder-led final adoption process. |
+| 0.8 | 14 December 2026 | Corrected the revision-history line break following the SOLAV-010 adoption entry. |
+| 0.7 | 14 December 2026 | Added SOLAV-010 — Privacy and Data Stewardship Policy, Version 1.0, as APPROVED / ADOPTED and recorded its effective date. |
+| 0.6 | 11 December 2026 | Recorded the formal adoption of SOLAV-002 and aligned the register with the clarified Phase I digital consultation and founder-led final adoption process. |
 
 ---
 
