@@ -32,7 +32,7 @@ The Governance Framework sets out SOLAV's governance principles, responsibilitie
 
 For complaints or appeals concerning SOLAV's activities, governance, or procedures, contact **solav.complaints@tuta.io**.
 
-Please avoid sending passwords, authentication or recovery codes, private keys, or unnecessary highly sensitive personal information. Email should not be assumed to provide end-to-end encryption in every configuration. Complaints concerning the Founder will be handled through an appropriate non-conflicted arrangement; the Founder will not assess or decide the merits of such a complaint.
+Please avoid sending passwords, authentication or recovery codes, private keys, or unnecessary highly sensitive personal information. Email should not be assumed to provide end-to-end encryption in every configuration. For a complaint concerning the Founder, do not send complaint details or identifying information to the public mailbox. Submit it privately to a non-conflicted founding coordinator through an existing direct private contact route. If no such route is available, use the public complaints address only to request instructions for a private submission, without disclosing the complaint's substance or identifying details. The Founder will not assess or decide the merits of such a complaint. A dedicated public security-incident reporting channel has not yet been established; do not send sensitive technical incident details or credentials to the complaints mailbox. It may be used only to request instructions for a private reporting route without disclosing incident details.
 
 ## Document Register
 
