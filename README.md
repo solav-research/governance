@@ -1,87 +1,108 @@
 # SOLAV Research & Publishing Initiative
 
-**Foundational documents, governance framework, and public institutional policies.**
+**Public governance, foundational documents, and institutional policies.**
 
-This repository contains the public foundational documentation of SOLAV Research & Publishing Initiative.
+SOLAV is an independent, non-commercial initiative advancing open research and scholarly communication. This repository is the authoritative public home of its adopted foundational documents and policies.
 
-SOLAV is an independent, non-commercial initiative advancing open research and scholarly communication.
+## At a glance
 
-## Foundational Charter
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/journal-check.svg" width="22" height="22" alt="" /> **Foundations**
 
-**[SOLAV-001 — Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md)**
+      Charter and governance framework.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/book-half.svg" width="22" height="22" alt="" /> **Research model**
 
-<sub>Version 1.0 · APPROVED / ADOPTED · Effective 11 December 2026</sub>
+      Open research and scholarly communication.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/shield-check.svg" width="22" height="22" alt="" /> **Safeguards**
 
-The Founding Charter establishes SOLAV's identity, purpose, vision, values, principles, and long-term direction.
+      Privacy, integrity, and responsible practice.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/people.svg" width="22" height="22" alt="" /> **Participation**
 
-**Current status:** Formally adopted and effective.
+      Accountability, complaints, and accessibility.
+    </td>
+  </tr>
+</table>
 
-The public review was closed on 11 December 2026. No comments were submitted through the official public review issue.
+## Adopted documents
 
-## Governance Framework
+### Foundational framework
 
-**[SOLAV-002 — Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md)**
+| Document | Current edition | Status |
+|---|---|---|
+| [SOLAV-001 · Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | v1.0 · Effective 11 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-002 · Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | v1.0 · Effective 11 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-003 · Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | v1.1 · Amended 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 
-<sub>Version 1.0 · APPROVED / ADOPTED · Effective 11 December 2026</sub>
+SOLAV-003 defines the independent assessment model, separates private assessment from optional publication through SOLAV itself, protects reviewer confidentiality, and clarifies that SOLAV has no external agency, referral, brokerage, or representation role.
 
-The Governance Framework sets out SOLAV's governance principles, responsibilities, decision-making arrangements, accountability mechanisms, and continuity safeguards.
+### Operational and safeguards policies
 
-**Current status:** Formally adopted and effective from 11 December 2026, following founding-team consultation and consensus. During Phase I, the Founder & Initial Initiative Coordinator issues the final adoption decision after confirming that the required consultation and consensus have been reached. Appropriately attributable digital records are accepted; physical signatures are not required.
+| Document | Current edition | Status |
+|---|---|---|
+| [SOLAV-004 · Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-010 · Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | v1.0 · Effective 14 Dec 2026 | ✓ APPROVED / ADOPTED |
 
-## Open Research and Scholarly Communication
+SOLAV-004 defines eligibility, operational readiness, official opening announcements, assessment stages, author responses, outcomes, and withdrawal. Its adoption does not open submissions.
 
-**[SOLAV-003 — Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md)**
+## Current operational notice
 
-<sub>Version 1.1 · APPROVED / ADOPTED · Original adoption 15 December 2026 · Amendment effective 16 December 2026</sub>
+<p><strong>SUBMISSIONS CLOSED</strong></p>
 
-The Framework establishes SOLAV's independent research assessment model, separates private assessment from optional public research release, protects voluntary reviewer participation and confidentiality, recognizes responsible use of AI and research-support tools, and defines capacity-based limits. Its amendment clarifies that SOLAV's role is confined to assessment and any separate publication through SOLAV itself. SOLAV does not act as a broker, referral service, intermediary, or representative for authors seeking publication elsewhere.
+No submission window is currently active. Formal submissions may be accepted only under a current official opening announcement, published after the required scope, qualified reviewer availability, submission channel, privacy safeguards, editorial arrangements, and other readiness conditions have been verified.
 
-## Research Submission and Assessment
+SOLAV's role is limited to research assessment and any separate decision to publish through SOLAV itself. It does not submit, forward, refer, recommend, broker, negotiate, or communicate with external publishers or other organizations on an author's behalf.
 
-**[SOLAV-004 — Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md)**
-
-<sub>Version 1.0 · APPROVED / ADOPTED · Effective 16 December 2026</sub>
-
-The Policy establishes eligibility and submission requirements, readiness conditions, official opening announcements, assessment stages, author responses, outcomes, and withdrawal. Its adoption does not open submissions. No submission window is currently active; submissions remain closed unless a current official opening announcement is published after the required capacity, channels, privacy safeguards, and assessment arrangements have been verified.
-
-SOLAV's role is limited to assessing research and considering optional publication through SOLAV itself. It does not submit, refer, recommend, broker, or communicate with external publishers on an author's behalf.
-
-## Privacy and Data Stewardship
-
-**[SOLAV-010 — Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md)**
-
-<sub>Version 1.0 · APPROVED / ADOPTED · Effective 14 December 2026</sub>
-
-The Policy establishes SOLAV's jurisdiction-neutral principles for data minimization, confidentiality, responsible handling of personal information, retention and disposal, cookies and tracking, and activity-specific privacy readiness.
-
-## Complaints and Appeals
+## Complaints and appeals
 
 For complaints or appeals concerning SOLAV's activities, governance, or procedures, contact **solav.complaints@tuta.io**.
 
-Please avoid sending passwords, authentication or recovery codes, private keys, or unnecessary highly sensitive personal information. Email should not be assumed to provide end-to-end encryption in every configuration. The mailbox also serves as an interim intake route for conflict-of-interest disclosures that do not concern the Founder: use the subject line **CONFIDENTIAL — CONFLICT OF INTEREST** and keep the initial message brief, sharing only what is necessary to request confidential handling. The Founder may receive or assess such a disclosure only where the Founder is not conflicted. A complaint or conflict-of-interest disclosure concerning the Founder must not be sent to the public mailbox with details or identifying information; submit it privately to a non-conflicted founding coordinator through an existing direct private contact route. If no such route is available, use the public address only to request instructions for private submission, without disclosing the matter's substance or identifying details. The Founder will not assess or decide the merits of a complaint or disclosure concerning the Founder. A dedicated public security-incident reporting channel has not yet been established; do not send sensitive technical incident details, exploit evidence, or credentials to the complaints mailbox. It may be used only to request instructions for a private reporting route without disclosing incident details.
+<details>
+  <summary>Confidentiality, conflicts, and security reporting</summary>
 
-## Document Register
+  Please avoid sending passwords, authentication or recovery codes, private keys, or unnecessary highly sensitive personal information. Email should not be assumed to provide end-to-end encryption in every configuration.
 
-**[View the Document Register](DOCUMENT-REGISTER.md)**
+  The mailbox also serves as an interim intake route for conflict-of-interest disclosures that do not concern the Founder: use the subject line **CONFIDENTIAL — CONFLICT OF INTEREST** and keep the initial message brief, sharing only what is necessary to request confidential handling. The Founder may receive or assess such a disclosure only where the Founder is not conflicted.
 
-The register identifies the status and development stage of SOLAV's foundational documents and planned policy areas.
+  A complaint or conflict-of-interest disclosure concerning the Founder must not be sent to the public mailbox with details or identifying information; submit it privately to a non-conflicted founding coordinator through an existing direct private contact route. If no such route is available, use the public address only to request instructions for private submission, without disclosing the matter's substance or identifying details. The Founder will not assess or decide the merits of a complaint or disclosure concerning the Founder.
 
-## Documentation Areas
+  A dedicated public security-incident reporting channel has not yet been established. Do not send sensitive technical incident details, exploit evidence, or credentials to the complaints mailbox. It may be used only to request instructions for a private reporting route without disclosing incident details.
+</details>
+
+## Document register
+
+**[Open the Public Document Register](DOCUMENT-REGISTER.md)**
+
+The register identifies the status and development stage of the foundational documents and planned policy areas. It is the index for the public documentation set.
+
+## Documentation scope
+
+SOLAV's public documentation covers:
 
 - Foundational identity and governance
 - Open research and scholarly communication
 - Research integrity and publication ethics
-- Authors' rights and licensing
-- Transparency and accountability
+- Authorship, contributions, and AI use
+- Copyright, licensing, and reuse
+- Conflicts of interest, funding, and transparency
+- Privacy and data stewardship
+- Complaints, appeals, corrections, and retractions
 - Community participation and accessibility
-- Digital continuity and responsible development
 
-## Documentation Principles
-
-SOLAV's public documentation is guided by intellectual independence, openness, scientific integrity, transparency, accessibility, proportionality, and long-term adaptability. Public documents identify their current status and must not imply that a policy, procedure, or operational capability exists before it has been properly approved and established.
+Policies and procedures are published only when approved and must not imply that an operational capability exists before it has been properly established. Their implementation remains proportionate to SOLAV's actual resources and verified capacity.
 
 ---
 
-**SOLAV Research & Publishing Initiative**
-
+**SOLAV Research & Publishing Initiative**  
 *Advancing open research and scholarly communication.*
+
+<sub>README icons: Bootstrap Icons v1.13.1, MIT License. Source and license are included in the [organization profile assets](https://github.com/solav-research/.github/tree/main/profile/assets/bootstrap-icons).</sub>
