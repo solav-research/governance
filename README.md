@@ -32,9 +32,19 @@ The Governance Framework sets out SOLAV's governance principles, responsibilitie
 
 **[SOLAV-003 — Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md)**
 
-<sub>Version 1.0 · APPROVED / ADOPTED · Effective 15 December 2026</sub>
+<sub>Version 1.1 · APPROVED / ADOPTED · Original adoption 15 December 2026 · Amendment effective 16 December 2026</sub>
 
-The Framework establishes SOLAV's independent research assessment model, separates private assessment from optional public research release, protects voluntary reviewer participation and confidentiality, recognizes responsible use of AI and research-support tools, and defines capacity-based limits. Its adoption does not by itself mean that submission services or reviewer capacity are operational.
+The Framework establishes SOLAV's independent research assessment model, separates private assessment from optional public research release, protects voluntary reviewer participation and confidentiality, recognizes responsible use of AI and research-support tools, and defines capacity-based limits. Its amendment clarifies that SOLAV's role is confined to assessment and any separate publication through SOLAV itself. SOLAV does not act as a broker, referral service, intermediary, or representative for authors seeking publication elsewhere.
+
+## Research Submission and Assessment
+
+**[SOLAV-004 — Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md)**
+
+<sub>Version 1.0 · APPROVED / ADOPTED · Effective 16 December 2026</sub>
+
+The Policy establishes eligibility and submission requirements, readiness conditions, official opening announcements, assessment stages, author responses, outcomes, and withdrawal. Its adoption does not open submissions. No submission window is currently active; submissions remain closed unless a current official opening announcement is published after the required capacity, channels, privacy safeguards, and assessment arrangements have been verified.
+
+SOLAV's role is limited to assessing research and considering optional publication through SOLAV itself. It does not submit, refer, recommend, broker, or communicate with external publishers on an author's behalf.
 
 ## Privacy and Data Stewardship
 
