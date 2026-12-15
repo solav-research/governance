@@ -12,7 +12,7 @@
 **Amendment Adoption Date:** 16 December 2026  
 **Amendment Effective Date:** 16 December 2026  
 **Amendment Approval Authority:** Founder & Initial Initiative Coordinator, following consideration of relevant founding-coordinator feedback  
-**Approval Authority:** Founder & Initial Initiative Coordinator, following unanimous founding-coordinator approval  
+**Original Approval Authority:** Founder & Initial Initiative Coordinator, following unanimous founding-coordinator approval  
 **Administrative Identifier History:** Originally designated SOLAV-004 when adopted on 15 December 2026; redesignated SOLAV-003 by SOLAV-DEC-008 on the same date. Version 1.0, the adoption decision, and the effective date remain unchanged; this correction does not alter the substantive Framework.
 
 ---
