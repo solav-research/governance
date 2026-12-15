@@ -30,7 +30,7 @@ The Governance Framework sets out SOLAV's governance principles, responsibilitie
 
 ## Open Research and Scholarly Communication
 
-**[SOLAV-004 — Open Research and Scholarly Communication Framework](foundational/SOLAV-004-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md)**
+**[SOLAV-003 — Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md)**
 
 <sub>Version 1.0 · APPROVED / ADOPTED · Effective 15 December 2026</sub>
 
