@@ -6,32 +6,10 @@ SOLAV is an independent, non-commercial initiative advancing open research and s
 
 ## At a glance
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/journal-check.svg" width="22" height="22" alt="" /> **Foundations**
-
-      Charter and governance framework.
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/book-half.svg" width="22" height="22" alt="" /> **Research model**
-
-      Open research and scholarly communication.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/shield-check.svg" width="22" height="22" alt="" /> **Safeguards**
-
-      Privacy, integrity, and responsible practice.
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/people.svg" width="22" height="22" alt="" /> **Participation**
-
-      Accountability, complaints, and accessibility.
-    </td>
-  </tr>
-</table>
+- ![Foundations](https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/journal-check.svg) **Foundations** — Charter and governance framework.
+- ![Research model](https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/book-half.svg) **Research model** — Open research and scholarly communication.
+- ![Safeguards](https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/shield-check.svg) **Safeguards** — Privacy, integrity, and responsible practice.
+- ![Participation](https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/people.svg) **Participation** — Accountability, complaints, and accessibility.
 
 ## Adopted documents
 
