@@ -28,6 +28,14 @@ The Governance Framework sets out SOLAV's governance principles, responsibilitie
 
 **Current status:** Formally adopted and effective from 11 December 2026, following founding-team consultation and consensus. During Phase I, the Founder & Initial Initiative Coordinator issues the final adoption decision after confirming that the required consultation and consensus have been reached. Appropriately attributable digital records are accepted; physical signatures are not required.
 
+## Open Research and Scholarly Communication
+
+**[SOLAV-004 — Open Research and Scholarly Communication Framework](foundational/SOLAV-004-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md)**
+
+<sub>Version 1.0 · APPROVED / ADOPTED · Effective 15 December 2026</sub>
+
+The Framework establishes SOLAV's independent research assessment model, separates private assessment from optional public research release, protects voluntary reviewer participation and confidentiality, recognizes responsible use of AI and research-support tools, and defines capacity-based limits. Its adoption does not by itself mean that submission services or reviewer capacity are operational.
+
 ## Privacy and Data Stewardship
 
 **[SOLAV-010 — Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md)**
