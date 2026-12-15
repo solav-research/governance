@@ -4,10 +4,10 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 0.9  
+**Version:** 1.0  
 **Status:** Active Development  
 **Established:** 2026-12-04  
-**Last Updated:** 2026-12-14
+**Last Updated:** 2026-12-15
 
 ---
 
@@ -41,13 +41,13 @@ A document shall not be considered an adopted policy merely because it appears i
 
 ## 4. Research and Scholarly Communication
 
-| ID | Document | Status |
-|---|---|---|
-| SOLAV-004 | Open Research and Scholarly Communication Framework | PLANNED |
-| SOLAV-005 | Research Submission and Assessment Policy | PLANNED |
-| SOLAV-006 | Editorial and Peer Review Policy | PLANNED |
-| SOLAV-007 | Research Integrity and Publication Ethics Policy | PLANNED |
-| SOLAV-008 | Authorship, Contributions and AI Use Policy | PLANNED |
+| ID | Document | Version | Status | Effective Date |
+|---|---|---|---|---|
+| SOLAV-004 | [Open Research and Scholarly Communication Framework](foundational/SOLAV-004-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | 1.0 | APPROVED / ADOPTED | 2026-12-15 |
+| SOLAV-005 | Research Submission and Assessment Policy | — | PLANNED | — |
+| SOLAV-006 | Editorial and Peer Review Policy | — | PLANNED | — |
+| SOLAV-007 | Research Integrity and Publication Ethics Policy | — | PLANNED | — |
+| SOLAV-008 | Authorship, Contributions and AI Use Policy | — | PLANNED | — |
 
 ## 5. Rights, Transparency and Community
 
@@ -111,10 +111,13 @@ The authoritative current version of the adopted Governance Framework is availab
 
 The Privacy and Data Stewardship Policy (SOLAV-010), Version 1.0, was approved and adopted on 14 December 2026. It establishes a jurisdiction-neutral privacy baseline and requires activity-specific review before new or materially changed activities collect or process personal information.
 
+The Open Research and Scholarly Communication Framework (SOLAV-004), Version 1.0, was unanimously approved by the founding coordinators and formally adopted by the Founder & Initial Initiative Coordinator on 15 December 2026, effective on the same date. It establishes SOLAV's independent research assessment model, the distinction between private assessment and optional public release, reviewer-volunteer and confidentiality principles, responsible AI use, and the initiative's capacity-based limits. Its adoption does not, by itself, activate the assessment service or establish that reviewer capacity or submission infrastructure is operational.
+
 ## 9. Revision History
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.0 | 15 December 2026 | Added SOLAV-004, Version 1.0, as APPROVED / ADOPTED; linked the authoritative document and recorded its effective date and scope. |
 | 0.9 | 14 December 2026 | Corrected the SOLAV-010 inventory row so it conforms to the three-column table and retains the policy's version, adoption status, and effective date. |
 | 0.4 | 5 December 2026 | Previous register edition. |
 | 0.5 | 11 December 2026 | Reconciled the Founding Charter's adopted status, corrected the Governance Framework's formal-adoption status, and deferred the separate mission/vision/values supplement because its substance is already covered by SOLAV-001. |
