@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-15
@@ -37,27 +37,26 @@ A document shall not be considered an adopted policy merely because it appears i
 |---|---|---|---|---|
 | SOLAV-001 | [Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | 1.0 | APPROVED / ADOPTED | 2026-12-11 |
 | SOLAV-002 | [Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | 1.0 | APPROVED / ADOPTED | 2026-12-11 |
-| SOLAV-003 | Mission, Vision and Core Values Supplement | — | DEFERRED | — |
 
 ## 4. Research and Scholarly Communication
 
 | ID | Document | Version | Status | Effective Date |
 |---|---|---|---|---|
-| SOLAV-004 | [Open Research and Scholarly Communication Framework](foundational/SOLAV-004-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | 1.0 | APPROVED / ADOPTED | 2026-12-15 |
-| SOLAV-005 | Research Submission and Assessment Policy | — | PLANNED | — |
-| SOLAV-006 | Editorial and Peer Review Policy | — | PLANNED | — |
-| SOLAV-007 | Research Integrity and Publication Ethics Policy | — | PLANNED | — |
-| SOLAV-008 | Authorship, Contributions and AI Use Policy | — | PLANNED | — |
+| SOLAV-003 | [Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | 1.0 | APPROVED / ADOPTED | 2026-12-15 |
+| SOLAV-004 | Research Submission and Assessment Policy | — | PLANNED | — |
+| SOLAV-005 | Editorial and Peer Review Policy | — | PLANNED | — |
+| SOLAV-006 | Research Integrity and Publication Ethics Policy | — | PLANNED | — |
+| SOLAV-007 | Authorship, Contributions and AI Use Policy | — | PLANNED | — |
 
 ## 5. Rights, Transparency and Community
 
 | ID | Document | Status |
 |---|---|---|
-| SOLAV-009 | Copyright, Licensing and Reuse Policy | PLANNED |
+| SOLAV-008 | Copyright, Licensing and Reuse Policy | PLANNED |
+| SOLAV-009 | Conflicts of Interest, Funding and Transparency Policy | PLANNED |
 | SOLAV-010 | [Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) (Version 1.0) | APPROVED / ADOPTED — Effective 2026-12-14 |
-| SOLAV-011 | Conflicts of Interest, Funding and Transparency Policy | PLANNED |
-| SOLAV-012 | Complaints, Appeals, Corrections and Retractions Policy | PLANNED |
-| SOLAV-013 | Community Guidelines and Accessibility Policy | PLANNED |
+| SOLAV-011 | Complaints, Appeals, Corrections and Retractions Policy | PLANNED |
+| SOLAV-012 | Community Guidelines and Accessibility Policy | PLANNED |
 
 ## 6. Development Principles
 
@@ -93,8 +92,6 @@ The Founding Charter (SOLAV-001), Version 1.0, was formally adopted on 11 Decemb
 
 The Governance Framework (SOLAV-002), Version 1.0, was formally adopted and became effective on 11 December 2026 following founding-team consultation and consensus. During Phase I, the Founder & Initial Initiative Coordinator issues the final adoption decision after confirming that the required consultation and consensus have been reached. Appropriately attributable digital consultation records are accepted; physical signatures are not required.
 
-A separate Mission, Vision and Core Values document (SOLAV-003) is deferred because those foundational matters are already addressed in SOLAV-001. A separate document may be reconsidered if a distinct practical need arises.
-
 The public review invitation has been closed. Its historical record remains available at:
 
 https://github.com/solav-research/governance/issues/1
@@ -107,20 +104,23 @@ The authoritative current version of the adopted Governance Framework is availab
 
 [ SOLAV-002 — Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md)
 
+The authoritative current version of the adopted Open Research and Scholarly Communication Framework is available here:
 
+[ SOLAV-003 — Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md)
 
 The Privacy and Data Stewardship Policy (SOLAV-010), Version 1.0, was approved and adopted on 14 December 2026. It establishes a jurisdiction-neutral privacy baseline and requires activity-specific review before new or materially changed activities collect or process personal information.
 
-The Open Research and Scholarly Communication Framework (SOLAV-004), Version 1.0, was unanimously approved by the founding coordinators and formally adopted by the Founder & Initial Initiative Coordinator on 15 December 2026, effective on the same date. It establishes SOLAV's independent research assessment model, the distinction between private assessment and optional public release, reviewer-volunteer and confidentiality principles, responsible AI use, and the initiative's capacity-based limits. Its adoption does not, by itself, activate the assessment service or establish that reviewer capacity or submission infrastructure is operational.
+The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.0, was unanimously approved by the founding coordinators and formally adopted by the Founder & Initial Initiative Coordinator on 15 December 2026, effective on the same date. It establishes SOLAV's independent research assessment model, the distinction between private assessment and optional public release, reviewer-volunteer and confidentiality principles, responsible AI use, and the initiative's capacity-based limits. Its adoption does not, by itself, activate the assessment service or establish that reviewer capacity or submission infrastructure is operational. The Framework was originally designated SOLAV-004 at adoption and was administratively redesignated SOLAV-003 on 15 December 2026 under SOLAV-DEC-008; its approved content and Version 1.0 remain unchanged.
 
 ## 9. Revision History
 
 | Version | Date | Revision |
 |---|---|---|
-| 1.0 | 15 December 2026 | Added SOLAV-004, Version 1.0, as APPROVED / ADOPTED; linked the authoritative document and recorded its effective date and scope. |
+| 1.1 | 15 December 2026 | Consolidated the public document sequence: redesignated the adopted Framework from SOLAV-004 to SOLAV-003, shifted planned documents to remove gaps, retained SOLAV-010 unchanged, removed the unnecessary standalone mission/vision/values supplement entry, and synchronized links and decision references. |
+| 1.0 | 15 December 2026 | Added the then-designated SOLAV-004 Framework, Version 1.0, as APPROVED / ADOPTED; linked the authoritative document and recorded its effective date and scope. The Framework was subsequently redesignated SOLAV-003 by SOLAV-DEC-008 without substantive amendment. |
 | 0.9 | 14 December 2026 | Corrected the SOLAV-010 inventory row so it conforms to the three-column table and retains the policy's version, adoption status, and effective date. |
 | 0.4 | 5 December 2026 | Previous register edition. |
-| 0.5 | 11 December 2026 | Reconciled the Founding Charter's adopted status, corrected the Governance Framework's formal-adoption status, and deferred the separate mission/vision/values supplement because its substance is already covered by SOLAV-001. |
+| 0.5 | 11 December 2026 | Reconciled the Founding Charter's adopted status, corrected the Governance Framework's formal-adoption status, and confirmed that a separate mission/vision/values supplement was unnecessary because its substance is already covered by SOLAV-001. |
 | 0.8 | 14 December 2026 | Corrected the revision-history line break following the SOLAV-010 adoption entry. |
 | 0.7 | 14 December 2026 | Added SOLAV-010 — Privacy and Data Stewardship Policy, Version 1.0, as APPROVED / ADOPTED and recorded its effective date. |
 | 0.6 | 11 December 2026 | Recorded the formal adoption of SOLAV-002 and aligned the register with the clarified Phase I digital consultation and founder-led final adoption process. |
