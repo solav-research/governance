@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.1  
+**Version:** 1.2  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-15
@@ -76,6 +76,8 @@ The development of all documents shall follow these principles:
 Each formal document shall have:
 
 - A unique document identifier.
+
+Public document identifiers are assigned sequentially only when a distinct document is accepted for inclusion in this register. Speculative, duplicate, or deferred concepts do not reserve numbers. Before any public release, the complete sequence and all related filenames, links, and cross-references must be checked. A change to an identifier already used by an adopted or published document requires a recorded decision, preservation of the historical identifier in prior decision records, and synchronized updates to all current references.
 - A version number.
 - An approval status.
 - An effective date, where applicable.
@@ -116,6 +118,7 @@ The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.0
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.2 | 15 December 2026 | Added a public control rule for sequential identifier allocation, non-reservation of speculative or deferred concepts, full-sequence checks before release, and traceable renumbering. |
 | 1.1 | 15 December 2026 | Consolidated the public document sequence: redesignated the adopted Framework from SOLAV-004 to SOLAV-003, shifted planned documents to remove gaps, retained SOLAV-010 unchanged, removed the unnecessary standalone mission/vision/values supplement entry, and synchronized links and decision references. |
 | 1.0 | 15 December 2026 | Added the then-designated SOLAV-004 Framework, Version 1.0, as APPROVED / ADOPTED; linked the authoritative document and recorded its effective date and scope. The Framework was subsequently redesignated SOLAV-003 by SOLAV-DEC-008 without substantive amendment. |
 | 0.9 | 14 December 2026 | Corrected the SOLAV-010 inventory row so it conforms to the three-column table and retains the policy's version, adoption status, and effective date. |
