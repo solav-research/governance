@@ -2,13 +2,16 @@
 
 **Document ID:** SOLAV-003  
 **Document Type:** Foundational Research and Scholarly Communication Framework  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** APPROVED / ADOPTED  
 **Classification:** PUBLIC  
 **Prepared:** 15 December 2026  
-**Last Updated:** 15 December 2026  
+**Last Updated:** 16 December 2026  
 **Adoption Date:** 15 December 2026  
 **Effective Date:** 15 December 2026  
+**Amendment Adoption Date:** 16 December 2026  
+**Amendment Effective Date:** 16 December 2026  
+**Amendment Approval Authority:** Founder & Initial Initiative Coordinator, following consideration of relevant founding-coordinator feedback  
 **Approval Authority:** Founder & Initial Initiative Coordinator, following unanimous founding-coordinator approval  
 **Administrative Identifier History:** Originally designated SOLAV-004 when adopted on 15 December 2026; redesignated SOLAV-003 by SOLAV-DEC-008 on the same date. Version 1.0, the adoption decision, and the effective date remain unchanged; this correction does not alter the substantive Framework.
 
@@ -20,9 +23,9 @@ Research should be able to progress through examination, improvement, evaluation
 
 SOLAV Research & Publishing Initiative seeks to contribute to this process by providing an independent and accessible research assessment service, supporting responsible scholarly communication, and enabling researchers to benefit from qualified scientific evaluation without being required to publish their work through SOLAV.
 
-The initiative recognizes that independent assessment and publication are related but distinct activities. A researcher may need a rigorous assessment before approaching a journal or another scholarly publisher, while retaining the freedom to choose where and how the work is eventually disseminated.
+The initiative recognizes that independent research assessment and publication are related but distinct activities. A researcher may seek a rigorous assessment as an end in itself, while retaining personal control over any later decisions concerning the work.
 
-SOLAV therefore seeks to establish a model in which scientific assessment is a service in its own right, assessment outcomes remain useful beyond the initiative, and publication through SOLAV is an additional choice rather than a condition of participation.
+SOLAV's role is confined to the assessment it undertakes and any separate decision it makes about publishing the work through SOLAV itself. It does not act as an agent, broker, representative, referral service, or intermediary between authors and external publishers or other organizations.
 
 This Framework establishes the principles, intended model, scope, and limits governing that approach.
 
@@ -65,7 +68,7 @@ SOLAV intends to contribute to the research process by helping researchers impro
 
 It does not seek to become an obligatory final destination for research, nor to restrict authors to publishing within its own activities.
 
-Researchers shall remain free to submit assessed work to other journals, publishers, repositories, or appropriate scholarly channels, subject to the policies and requirements of those destinations.
+Researchers remain free to make their own independent decisions about any further dissemination of their work. Any submission or communication with an external journal, publisher, repository, or other organization is solely the author's own initiative and responsibility. SOLAV does not submit, forward, recommend, refer, broker, represent, negotiate, or communicate with external destinations on an author's behalf.
 
 ### 2.3. No Institutional Gatekeeping
 
@@ -104,23 +107,25 @@ Following the assessment process, an author may choose between two independent p
 
 **A. Private Research Assessment**
 
-The author receives the assessment outcome and the relevant documentation in a portable form. The work remains unpublished by SOLAV, and the author may use the assessment dossier when approaching another scholarly publisher or for other legitimate scholarly purposes.
+The author receives the assessment outcome and the relevant documentation directly from SOLAV for the author's own records and consideration. The work remains unpublished by SOLAV unless the author separately chooses the second pathway. A private assessment does not create any duty for SOLAV to contact, approach, refer, recommend, or send the work or its assessment materials to an external person or organization.
 
 **B. Optional SOLAV Research Release**
 
-The author may separately choose to make the assessed work publicly available through SOLAV, subject to the applicable editorial decision, publication requirements, rights, and licensing arrangements.
+The author may separately request consideration of the assessed work for public release through SOLAV itself, subject to a separate editorial decision, available capacity, publication requirements, rights, and licensing arrangements. A request does not guarantee publication.
 
-The decision to publish through SOLAV shall be separate from the decision to submit the work for assessment. Submission or completion of assessment shall not constitute automatic consent to public release.
+The decision to pursue public release through SOLAV shall be separate from the decision to submit the work for assessment. Submission or completion of assessment shall not constitute automatic consent to public release.
 
-### 3.4. Freedom of Publication Choice
+### 3.4. Author Freedom and the Limits of SOLAV's Role
 
-SOLAV shall not require an author to publish with the initiative as a condition of obtaining an assessment dossier.
+SOLAV shall not require an author to pursue public release through the initiative as a condition of obtaining an assessment outcome.
 
-A decision not to publish through SOLAV shall not invalidate the assessment already completed or prevent the author from receiving the documentation to which they are entitled.
+An author remains free to decide independently whether to retain, revise, disclose, or otherwise use the author's own research and assessment documents, subject to applicable confidentiality, reviewer-permission, privacy, intellectual-property, and third-party rights restrictions.
 
-The assessment service shall not be represented as a guarantee that another publisher will accept the work, recognize the assessment as a substitute for its own review, or waive any of its publication requirements.
+Any decision to share the work or assessment documents with an external party is made and carried out solely by the author. SOLAV shall not identify or select external destinations, recommend or nominate the work, transmit or forward files, make introductions, negotiate, communicate, or follow up on the author's behalf.
 
-An author choosing a public SOLAV Research Release should be informed that other publishers may regard the public release as prior publication under their own policies.
+SOLAV makes no promise that any external journal, publisher, university, repository, professional body, or other organization will receive, recognize, consider, accept, publish, or rely upon a work or an assessment record.
+
+Before requesting public release through SOLAV, an author should consider that other organizations may apply their own prior-publication rules. SOLAV does not interpret or represent the policies of those organizations; checking them remains the author's responsibility.
 
 ## 4. Fundamental Principles of Assessment
 
@@ -216,38 +221,40 @@ Additional specialist assessment may be required where the subject, methodology,
 
 The number of reviews does not, by itself, establish the validity of a research finding. The competence, independence, scope, and quality of the assessment remain essential.
 
-## 7. Portable Research Assessment Dossier
+## 7. Research Assessment Record for the Author
 
 ### 7.1. Purpose
 
-SOLAV intends to provide authors with a documented assessment outcome that remains useful beyond the initiative.
+SOLAV shall provide the author with a documented record of the assessment actually conducted, subject to the applicable confidentiality, reviewer-permission, and record-handling requirements.
 
-The assessment dossier shall be designed to support the author's ability to understand the evaluation, revise the work, demonstrate the assessment undertaken, and share the relevant documentation with another scholarly publisher where appropriate.
+The record is intended to inform the author about the assessment, its reasoning, scope, limitations, and outcome. It is not a referral document, endorsement for an external publisher, or promise of acceptance by any other organization.
 
 ### 7.2. Intended Contents
 
-According to the nature and outcome of the assessment, the dossier may include:
+According to the nature and outcome of the assessment, the record may include:
 
-- The identity and version of the research work assessed.
+- The title and identifiable version of the research work assessed.
+- The assessment reference and dates.
 - The declared assessment model and scope.
-- The anonymized reports of the reviewers.
+- The anonymized reviewer reports, subject to the applicable permissions and conditions.
 - A summary of the principal scientific and methodological findings.
 - The author's responses and relevant revision information.
 - The final editorial assessment and its limitations.
-- Relevant dates and a record identifying the assessed version.
-- A record of any matters that were not assessed or could not be independently verified.
+- A record of matters that were not assessed or could not be independently verified.
 
 The precise structure and format shall be established through the applicable operational procedures.
 
-### 7.3. Transfer to Other Publishers
+### 7.3. Delivery to the Author; No External Intermediation
 
-At the author's request, SOLAV may provide the relevant dossier in a form suitable for confidential submission to another publisher.
+The assessment record shall be delivered to the author or the authorized corresponding author through the designated SOLAV communication channel.
 
-Reviewer reports shall be transferred only under the permissions and conditions communicated to reviewers before they accept the relevant assignment.
+SOLAV's responsibility concerning a private assessment ends with providing the author the outcome and documentation to which the author is entitled, together with any necessary explanation of its scope and limitations.
 
-Reviewer identities and personal information shall be removed from transferable reports unless the reviewer has given specific, informed permission for the relevant disclosure.
+SOLAV shall not submit, send, forward, transmit, refer, recommend, nominate, endorse, broker, negotiate, make introductions, or communicate with an external journal, publisher, university, repository, professional body, or other organization concerning the author's work or assessment record.
 
-The receiving publisher shall determine independently whether it accepts, considers, or relies upon the dossier. SOLAV shall not promise recognition or acceptance by external publishers.
+SOLAV does not act as an agent, representative, intermediary, placement service, or publication broker, and assumes no obligation to any external party arising from the assessment.
+
+If an author independently decides to share any part of the work or assessment record, that action is entirely the author's own responsibility. Any such disclosure remains subject to reviewer permissions and conditions communicated in advance, confidentiality, privacy, intellectual-property rights, and applicable restrictions. SOLAV does not arrange, facilitate, transmit, or follow up on that disclosure.
 
 ### 7.4. Confidentiality of Private Assessments
 
@@ -544,11 +551,15 @@ The assessment service shall be activated only when the necessary operational ar
 
 The existence of this Framework or its supporting policies shall not, by itself, be presented as evidence that the service is ready to receive and assess research.
 
-### 15.4. No Guarantee of External Recognition
+### 15.4. No External Agency, Referral, or Recognition Role
 
-SOLAV may provide documented assessment outcomes and public research releases, but it shall not guarantee that external publishers, universities, indexing services, professional bodies, or other organizations will recognize them in a particular manner.
+SOLAV's activities are limited to the independent assessment of research and, where separately chosen and approved, the publication of research through SOLAV itself.
 
-The initiative shall describe its activities accurately and shall not imply accreditation, indexing, certification, or institutional recognition that has not been obtained.
+SOLAV does not act as an intermediary, agent, broker, representative, referral service, recommendation service, or placement service for authors seeking publication or recognition elsewhere. It does not undertake to submit or transmit work, contact external publishers, make introductions, recommend journals, negotiate with third parties, or follow up on external publication opportunities.
+
+No partnership, affiliation, agreement, endorsement, referral arrangement, or other relationship with an external journal, publisher, university, indexing service, professional body, or other organization shall be implied by this Framework. Any future relationship, if ever considered, would require a separate, specific, transparent, and properly authorized decision; none is established by this Framework.
+
+SOLAV does not promise or guarantee that external organizations will recognize, receive, consider, accept, publish, index, certify, or rely upon its assessments or public research releases. SOLAV shall not imply accreditation, indexing, certification, institutional recognition, or external acceptance that has not actually been obtained.
 
 ## 16. Governance and Editorial Independence
 
@@ -587,7 +598,8 @@ Any material change to the initiative's fundamental commitment to independent, a
 
 | Version | Date | Revision |
 |---|---|---|
-| 1.0 | 15 December 2026 | Initial version, unanimously approved by the founding coordinators and formally adopted for public release. |
+| 1.1 | 16 December 2026 | Clarified SOLAV's role as limited to independent assessment and any separate SOLAV publication; removed external dossier-transfer and referral functions; established that authors alone control any independent external sharing; disclaimed external agency, brokerage, recommendation, and unestablished third-party relationships. |
+| 1.0 | 15 December 2026 | Initial version, unanimously approved by the founding coordinators and formally adopted for public release under its then-current identifier. |
 
 ---
 
