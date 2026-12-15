@@ -4,10 +4,10 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.2  
+**Version:** 1.3  
 **Status:** Active Development  
 **Established:** 2026-12-04  
-**Last Updated:** 2026-12-15
+**Last Updated:** 2026-12-16
 
 ---
 
@@ -42,8 +42,8 @@ A document shall not be considered an adopted policy merely because it appears i
 
 | ID | Document | Version | Status | Effective Date |
 |---|---|---|---|---|
-| SOLAV-003 | [Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | 1.0 | APPROVED / ADOPTED | 2026-12-15 |
-| SOLAV-004 | Research Submission and Assessment Policy | — | PLANNED | — |
+| SOLAV-003 | [Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | 1.1 | APPROVED / ADOPTED | 2026-12-16 (amendment) |
+| SOLAV-004 | [Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-005 | Editorial and Peer Review Policy | — | PLANNED | — |
 | SOLAV-006 | Research Integrity and Publication Ethics Policy | — | PLANNED | — |
 | SOLAV-007 | Authorship, Contributions and AI Use Policy | — | PLANNED | — |
@@ -112,12 +112,15 @@ The authoritative current version of the adopted Open Research and Scholarly Com
 
 The Privacy and Data Stewardship Policy (SOLAV-010), Version 1.0, was approved and adopted on 14 December 2026. It establishes a jurisdiction-neutral privacy baseline and requires activity-specific review before new or materially changed activities collect or process personal information.
 
-The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.0, was unanimously approved by the founding coordinators and formally adopted by the Founder & Initial Initiative Coordinator on 15 December 2026, effective on the same date. It establishes SOLAV's independent research assessment model, the distinction between private assessment and optional public release, reviewer-volunteer and confidentiality principles, responsible AI use, and the initiative's capacity-based limits. Its adoption does not, by itself, activate the assessment service or establish that reviewer capacity or submission infrastructure is operational. The Framework was originally designated SOLAV-004 at adoption and was administratively redesignated SOLAV-003 on 15 December 2026 under SOLAV-DEC-008; its approved content and Version 1.0 remain unchanged.
+The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.1, retains its original adoption date of 15 December 2026 and was amended and re-adopted on 16 December 2026. The amendment confines SOLAV's role to independent research assessment and any separate publication through SOLAV itself. It removes any external dossier-transfer, referral, recommendation, brokerage, or publication-placement role and makes clear that authors alone are responsible for any independent external sharing.
+
+The Research Submission and Assessment Policy (SOLAV-004), Version 1.0, was adopted and became effective on 16 December 2026. It establishes submission eligibility, verified readiness conditions, limited and officially announced submission periods, assessment stages, author communication, outcomes, withdrawal, and the assessment record delivered directly to the author. Its adoption does not open submissions. No submission window is currently active; formal intake remains closed unless and until SOLAV publishes an official opening announcement following verification of the required operational capacity and safeguards. The Policy does not establish an active submission portal, reviewer network, external partnership, or third-party intermediary service.
 
 ## 9. Revision History
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.3 | 16 December 2026 | Recorded SOLAV-003 Version 1.1 and SOLAV-004 Version 1.0 as adopted; linked SOLAV-004; and clarified that policy adoption does not open submissions or establish external intermediary services. |
 | 1.2 | 15 December 2026 | Added a public control rule for sequential identifier allocation, non-reservation of speculative or deferred concepts, full-sequence checks before release, and traceable renumbering. |
 | 1.1 | 15 December 2026 | Consolidated the public document sequence: redesignated the adopted Framework from SOLAV-004 to SOLAV-003, shifted planned documents to remove gaps, retained SOLAV-010 unchanged, removed the unnecessary standalone mission/vision/values supplement entry, and synchronized links and decision references. |
 | 1.0 | 15 December 2026 | Added the then-designated SOLAV-004 Framework, Version 1.0, as APPROVED / ADOPTED; linked the authoritative document and recorded its effective date and scope. The Framework was subsequently redesignated SOLAV-003 by SOLAV-DEC-008 without substantive amendment. |
