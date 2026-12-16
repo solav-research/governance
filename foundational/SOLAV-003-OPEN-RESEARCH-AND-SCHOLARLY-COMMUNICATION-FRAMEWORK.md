@@ -204,7 +204,7 @@ The initiative shall communicate material limitations clearly and shall not lowe
 
 ## 6. General Assessment Structure
 
-The detailed operational procedure shall be established by the Research Submission and Assessment Policy (SOLAV-004) and the Editorial and Peer Review Policy (SOLAV-005).
+The detailed operational procedures for submission, assessment, and peer review are established by the Research Submission and Assessment Policy (SOLAV-004) and the Editorial and Peer Review Policy (SOLAV-005).
 
 The intended assessment model shall include the following general elements:
 
@@ -317,7 +317,7 @@ Reviewers shall protect submitted manuscripts, associated files, unpublished fin
 
 They shall disclose relevant conflicts of interest and shall not use confidential research information for personal, professional, or competitive advantage.
 
-The detailed requirements governing reviewer selection, confidentiality, withdrawal, permissions, and conflict management shall be established in SOLAV-005.
+The detailed requirements governing reviewer selection, confidentiality, withdrawal, permissions, and conflict management are established in SOLAV-005.
 
 ## 9. Responsible Use of Artificial Intelligence and Research-Support Tools
 
@@ -408,7 +408,7 @@ Reviewers and editors remain responsible for their own reasoning, reports, recom
 
 AI-generated assessments or detection results shall not, by themselves, constitute conclusive evidence of research misconduct or justify an adverse decision. Any concern shall be examined through appropriate human review and fair procedures.
 
-Detailed requirements for authors, reviewers, and editors shall be established in SOLAV-005 and SOLAV-007.
+Detailed requirements for reviewers and editors are established in SOLAV-005. Further requirements for authors and AI use are to be established in SOLAV-007.
 
 ## 10. Submission Accessibility and Scholarly Communication
 
@@ -599,6 +599,7 @@ Any material change to the initiative's fundamental commitment to independent, a
 | Version | Date | Revision |
 |---|---|---|
 | 1.1 | 16 December 2026 | Clarified SOLAV's role as limited to independent assessment and any separate SOLAV publication; removed external dossier-transfer and referral functions; established that authors alone control any independent external sharing; disclaimed external agency, brokerage, recommendation, and unestablished third-party relationships. |
+| 1.1 (editorial maintenance) | 16 December 2026 | Updated forward-looking references to the Editorial and Peer Review Policy after its adoption; no substantive change to the Framework's meaning, requirements, or authority. |
 | 1.0 | 15 December 2026 | Initial version, unanimously approved by the founding coordinators and formally adopted for public release under its then-current identifier. |
 
 ---
