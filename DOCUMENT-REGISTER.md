@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.8  
+**Version:** 1.9  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-16
@@ -44,17 +44,17 @@ A document shall not be considered an adopted policy merely because it appears i
 |---|---|---|---|---|
 | SOLAV-003 | [Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | 1.1 | APPROVED / ADOPTED | Original adoption 2026-12-15; amendment adopted and effective 2026-12-16 |
 | SOLAV-004 | [Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
-| SOLAV-005 | [Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
-| SOLAV-006 | [Research Integrity and Publication Ethics Policy](policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
-| SOLAV-007 | [Authorship, Contributions and AI Use Policy](policies/SOLAV-007-AUTHORSHIP-CONTRIBUTIONS-AND-AI-USE-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
+| SOLAV-005 | [Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | 1.1 | APPROVED / ADOPTED | 2026-12-16 |
+| SOLAV-006 | [Research Integrity and Publication Ethics Policy](policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | 1.1 | APPROVED / ADOPTED | 2026-12-16 |
+| SOLAV-007 | [Authorship, Contributions and AI Use Policy](policies/SOLAV-007-AUTHORSHIP-CONTRIBUTIONS-AND-AI-USE-POLICY.md) | 1.1 | APPROVED / ADOPTED | 2026-12-16 |
 
 ## 5. Rights, Transparency and Community
 
 | ID | Document | Version | Status | Adoption / Effective Date |
 |---|---|---|---|---|
-| SOLAV-008 | [Copyright, Licensing and Reuse Policy](policies/SOLAV-008-COPYRIGHT-LICENSING-AND-REUSE-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
-| SOLAV-009 | Conflicts of Interest, Funding and Transparency Policy | — | PLANNED | — |
-| SOLAV-010 | [Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-14 |
+| SOLAV-008 | [Copyright, Licensing and Reuse Policy](policies/SOLAV-008-COPYRIGHT-LICENSING-AND-REUSE-POLICY.md) | 1.1 | APPROVED / ADOPTED | 2026-12-16 |
+| SOLAV-009 | [Conflicts of Interest, Funding and Transparency Policy](policies/SOLAV-009-CONFLICTS-OF-INTEREST-FUNDING-AND-TRANSPARENCY-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
+| SOLAV-010 | [Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | 1.1 | APPROVED / ADOPTED | Original adoption 2026-12-14; amendment adopted and effective 2026-12-16 |
 | SOLAV-011 | Complaints, Appeals, Corrections and Retractions Policy | — | PLANNED | — |
 | SOLAV-012 | Community Guidelines and Accessibility Policy | — | PLANNED | — |
 
@@ -110,7 +110,7 @@ The authoritative current version of the adopted Open Research and Scholarly Com
 
 [ SOLAV-003 — Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md)
 
-The Privacy and Data Stewardship Policy (SOLAV-010), Version 1.0, was approved and adopted on 14 December 2026. It establishes a jurisdiction-neutral privacy baseline and requires activity-specific review before new or materially changed activities collect or process personal information.
+The Privacy and Data Stewardship Policy (SOLAV-010), Version 1.1, was originally adopted on 14 December 2026 and amended, with the amendment effective, on 16 December 2026. The amendment expressly protects confidential internal, financial, scholarly, and governance records; establishes a proportionate process for assessing external requests; distinguishes SOLAV's own disclosure decisions from provider-level processing; and clarifies preservation, retention, and secure disposal. It does not promise absolute immunity from valid mandatory processes or external-provider disclosure.
 
 The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.1, retains its original adoption date of 15 December 2026 and was amended and re-adopted on 16 December 2026. The amendment confines SOLAV's role to independent research assessment and any separate publication through SOLAV itself. It removes any external dossier-transfer, referral, recommendation, brokerage, or publication-placement role and makes clear that authors alone are responsible for any independent external sharing.
 
@@ -122,12 +122,16 @@ The Research Integrity and Publication Ethics Policy (SOLAV-006), Version 1.0, w
 
 The Authorship, Contributions and AI Use Policy (SOLAV-007), Version 1.0, was adopted and became effective on 16 December 2026. It establishes contribution-based authorship, fair recognition, optional use of CRediT, proportionate disclosure of material AI assistance, human accountability, and safeguards for confidential material. It does not impose a blanket AI prohibition, mandatory software, exhaustive prompt logs, or an authorship arbitration service.
 
-The Copyright, Licensing and Reuse Policy (SOLAV-008), Version 1.0, was adopted and became effective on 16 December 2026. It distinguishes ownership, permission for private assessment, non-exclusive publication permission, and public reuse licensing. It does not require copyright transfer, exclusive publishing rights, or one mandatory public license. It also requires the copyright holder's name and relevant license information to appear inside each full-text publication file; the implementation of that requirement before the first public research release is tracked separately under WORK-038.
+The Copyright, Licensing and Reuse Policy (SOLAV-008), Version 1.1, was adopted and became effective on 16 December 2026. It distinguishes ownership, permission for private assessment, non-exclusive publication permission, and public reuse licensing. It does not require copyright transfer, exclusive publishing rights, or one mandatory public license. It also requires the copyright holder's name and relevant license information to appear inside each full-text publication file; the implementation of that requirement before the first public research release is tracked separately under WORK-038.
+The Conflicts of Interest, Funding and Transparency Policy (SOLAV-009), Version 1.0, was adopted and became effective on 16 December 2026. It establishes proportionate conflict disclosure and management; transparent declarations of research funding and material support; safeguards for confidential and anonymous donor arrangements; controls for in-kind support, reimbursements, compensation, and personal benefits; and a distinction between confidential internal financial records and proportionate public financial summaries. Its adoption does not authorize fundraising, accepting funds, establishing payment infrastructure, or making payments. The internal implementation of future financial records and instruments is tracked under WORK-039.
+
+SOLAV-005, SOLAV-006, SOLAV-007, and SOLAV-008 were updated to Version 1.1 on 16 December 2026 solely to synchronize cross-references with the adopted policy sequence. These editorial updates did not change their substantive requirements.
 
 ## 9. Revision History
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.9 | 16 December 2026 | Recorded SOLAV-009 v1.0 as adopted; amended SOLAV-010 to v1.1; synchronized SOLAV-005 through SOLAV-008 to v1.1 for editorial cross-reference corrections; and updated the public status narrative and links. SOLAV-009 adoption does not authorize or activate financial activity. |
 | 1.8 | 16 December 2026 | Recorded SOLAV-008 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, clarified free reading access versus public reuse licensing, and synchronized the public status narrative; prior adoptions remain recorded in preceding editions. |
 | 1.7 | 16 December 2026 | Recorded SOLAV-007 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and synchronized the public status narrative; SOLAV-006 and earlier adoptions remain recorded in preceding editions. |
 | 1.6 | 16 December 2026 | Recorded SOLAV-006 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and synchronized the public status narrative; SOLAV-005 adoption and external-journal notice remain recorded in the preceding edition. |
