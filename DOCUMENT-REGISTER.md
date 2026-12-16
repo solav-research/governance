@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.9  
+**Version:** 1.10  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-16
@@ -42,7 +42,7 @@ A document shall not be considered an adopted policy merely because it appears i
 
 | ID | Document | Version | Status | Adoption / Effective Date |
 |---|---|---|---|---|
-| SOLAV-003 | [Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | 1.1 | APPROVED / ADOPTED | Original adoption 2026-12-15; amendment adopted and effective 2026-12-16 |
+| SOLAV-003 | [Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | 1.2 | APPROVED / ADOPTED | Original adoption 2026-12-15; amendment adopted and effective 2026-12-16 |
 | SOLAV-004 | [Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-005 | [Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | 1.1 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-006 | [Research Integrity and Publication Ethics Policy](policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | 1.1 | APPROVED / ADOPTED | 2026-12-16 |
@@ -112,7 +112,7 @@ The authoritative current version of the adopted Open Research and Scholarly Com
 
 The Privacy and Data Stewardship Policy (SOLAV-010), Version 1.1, was originally adopted on 14 December 2026 and amended, with the amendment effective, on 16 December 2026. The amendment expressly protects confidential internal, financial, scholarly, and governance records; establishes a proportionate process for assessing external requests; distinguishes SOLAV's own disclosure decisions from provider-level processing; and clarifies preservation, retention, and secure disposal. It does not promise absolute immunity from valid mandatory processes or external-provider disclosure.
 
-The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.1, retains its original adoption date of 15 December 2026 and was amended and re-adopted on 16 December 2026. The amendment confines SOLAV's role to independent research assessment and any separate publication through SOLAV itself. It removes any external dossier-transfer, referral, recommendation, brokerage, or publication-placement role and makes clear that authors alone are responsible for any independent external sharing.
+The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.2, retains its original adoption date of 15 December 2026 and subsequent amendment history of 16 December 2026. Version 1.2 synchronizes the Framework's supporting-policy references with SOLAV-009 and SOLAV-010; its research model and substantive scope remain unchanged. The earlier amendment confines SOLAV's role to independent research assessment and any separate publication through SOLAV itself, removes any external dossier-transfer, referral, recommendation, brokerage, or publication-placement role, and makes clear that authors alone are responsible for any independent external sharing.
 
 The Research Submission and Assessment Policy (SOLAV-004), Version 1.0, was adopted and became effective on 16 December 2026. It establishes submission eligibility, verified readiness conditions, limited and officially announced submission periods, assessment stages, author communication, outcomes, withdrawal, and the assessment record delivered directly to the author. Its adoption does not open submissions. No submission window is currently active; formal intake remains closed unless and until SOLAV publishes an official opening announcement following verification of the required operational capacity and safeguards. The Policy does not establish an active submission portal, reviewer network, external partnership, or third-party intermediary service.
 
@@ -131,6 +131,7 @@ SOLAV-005, SOLAV-006, SOLAV-007, and SOLAV-008 were updated to Version 1.1 on 16
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.10 | 16 December 2026 | Updated SOLAV-003 to Version 1.2 to align its supporting-policy references with SOLAV-009 and amended SOLAV-010; synchronized the public index and status narrative. No change was made to the Framework's research model or substantive scope. |
 | 1.9 | 16 December 2026 | Recorded SOLAV-009 v1.0 as adopted; amended SOLAV-010 to v1.1; synchronized SOLAV-005 through SOLAV-008 to v1.1 for editorial cross-reference corrections; and updated the public status narrative and links. SOLAV-009 adoption does not authorize or activate financial activity. |
 | 1.8 | 16 December 2026 | Recorded SOLAV-008 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, clarified free reading access versus public reuse licensing, and synchronized the public status narrative; prior adoptions remain recorded in preceding editions. |
 | 1.7 | 16 December 2026 | Recorded SOLAV-007 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and synchronized the public status narrative; SOLAV-006 and earlier adoptions remain recorded in preceding editions. |
