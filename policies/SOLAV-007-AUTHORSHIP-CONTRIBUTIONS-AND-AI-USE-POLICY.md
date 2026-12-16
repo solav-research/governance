@@ -660,7 +660,7 @@ Amendments shall follow the adopted governance and document-control procedures.
 - SOLAV-004 — Research Submission and Assessment Policy.
 - SOLAV-005 — Editorial and Peer Review Policy.
 - SOLAV-006 — Research Integrity and Publication Ethics Policy.
-- SOLAV-008 — Copyright, Licensing and Reuse Policy (planned).
+- SOLAV-008 — Copyright, Licensing and Reuse Policy.
 - SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy (planned).
 - SOLAV-010 — Privacy and Data Stewardship Policy.
 - SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy (planned).
