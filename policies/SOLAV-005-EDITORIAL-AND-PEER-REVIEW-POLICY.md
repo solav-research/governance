@@ -719,7 +719,7 @@ The adoption or amendment of this Policy shall not by itself open submissions or
 - SOLAV-004 — Research Submission and Assessment Policy.
 - SOLAV-006 — Research Integrity and Publication Ethics Policy (planned).
 - SOLAV-007 — Authorship, Contributions and AI Use Policy (planned).
-- SOLAV-008 — Copyright, Licensing and Reuse Policy (planned).
+- SOLAV-008 — Copyright, Licensing and Reuse Policy.
 - SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy (planned).
 - SOLAV-010 — Privacy and Data Stewardship Policy.
 - SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy (planned).
