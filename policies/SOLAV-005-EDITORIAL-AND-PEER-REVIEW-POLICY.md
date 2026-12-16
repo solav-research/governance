@@ -473,13 +473,13 @@ It does not constitute acceptance, approval, endorsement, accreditation, certifi
 
 Every other journal or publisher independently determines whether a manuscript falls within its scope and whether it meets that outlet's own editorial, scientific, ethical, and publication requirements. An external journal or publisher may decline to consider the manuscript, reject it, request revisions, or reach a different assessment, regardless of any result previously issued by SOLAV.
 
-A favourable SOLAV assessment or publication by SOLAV shall not bind, compel, or predetermine an external editorial decision. SOLAV makes no representation or guarantee of external acceptance, recognition, endorsement, indexing, or publication.
+A favourable SOLAV assessment or publication by SOLAV shall not bind, compel, or predetermine an external editorial decision. SOLAV makes no representation or guarantee of external acceptance, recognition, endorsement, indexing, or publication. Authors considering an external submission are responsible for independently checking the relevant outlet's rules on prior publication, public availability, preprints, licensing, and simultaneous submission. Publication or public release through SOLAV may affect eligibility under those external rules.
 
 ### 13.5 Mandatory Notice in Author-Facing Outcomes
 
 Every assessment record and author-facing outcome communication issued by SOLAV shall include a clearly visible notice substantially equivalent to the following:
 
-> **External Journal and Publisher Disclaimer:** This assessment outcome and any publication decision apply solely within SOLAV Research & Publishing Initiative. They do not constitute acceptance, endorsement, accreditation, certification, or a guarantee of acceptance or publication by any other journal, publisher, institution, or organization. Every external journal or publisher independently applies its own scope, policies, criteria, and review procedures and retains sole authority over its decisions. A favourable SOLAV assessment or publication by SOLAV does not bind or predetermine any external decision.
+> **External Journal and Publisher Disclaimer:** This assessment outcome and any publication decision apply solely within SOLAV Research & Publishing Initiative. They do not constitute acceptance, endorsement, accreditation, certification, or a guarantee of acceptance or publication by any other journal, publisher, institution, or organization. Every external journal or publisher independently applies its own scope, policies, criteria, and review procedures and retains sole authority over its decisions. A favourable SOLAV assessment or publication by SOLAV does not bind or predetermine any external decision. Authors considering an external submission are responsible for checking that outlet's rules on prior publication, public availability, preprints, licensing, and simultaneous submission.
 
 This notice shall not be omitted merely because an outcome is favourable or because the work has been approved for publication through SOLAV.
 
@@ -728,7 +728,7 @@ The adoption or amendment of this Policy shall not by itself open submissions or
 
 Committee on Publication Ethics (COPE) Council. *Ethical Guidelines for Peer Reviewers*. Version 2, September 2017.
 
-https://publicationethics.org/files/Ethical_Guidelines_For_Peer_Reviewers.pdf
+https://doi.org/10.24318/cope.2019.1.9
 
 This guidance is cited as a professional reference for reviewer conduct and editorial practice. Its citation does not imply membership, endorsement, certification, or formal affiliation between SOLAV and COPE.
 
