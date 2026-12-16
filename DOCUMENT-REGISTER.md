@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.7  
+**Version:** 1.8  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-16
@@ -52,7 +52,7 @@ A document shall not be considered an adopted policy merely because it appears i
 
 | ID | Document | Version | Status | Adoption / Effective Date |
 |---|---|---|---|---|
-| SOLAV-008 | Copyright, Licensing and Reuse Policy | — | PLANNED | — |
+| SOLAV-008 | [Copyright, Licensing and Reuse Policy](policies/SOLAV-008-COPYRIGHT-LICENSING-AND-REUSE-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-009 | Conflicts of Interest, Funding and Transparency Policy | — | PLANNED | — |
 | SOLAV-010 | [Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-14 |
 | SOLAV-011 | Complaints, Appeals, Corrections and Retractions Policy | — | PLANNED | — |
@@ -122,10 +122,13 @@ The Research Integrity and Publication Ethics Policy (SOLAV-006), Version 1.0, w
 
 The Authorship, Contributions and AI Use Policy (SOLAV-007), Version 1.0, was adopted and became effective on 16 December 2026. It establishes contribution-based authorship, fair recognition, optional use of CRediT, proportionate disclosure of material AI assistance, human accountability, and safeguards for confidential material. It does not impose a blanket AI prohibition, mandatory software, exhaustive prompt logs, or an authorship arbitration service.
 
+The Copyright, Licensing and Reuse Policy (SOLAV-008), Version 1.0, was adopted and became effective on 16 December 2026. It distinguishes ownership, permission for private assessment, non-exclusive publication permission, and public reuse licensing. It does not require copyright transfer, exclusive publishing rights, or one mandatory public license. It also requires the copyright holder's name and relevant license information to appear inside each full-text publication file; the implementation of that requirement before the first public research release is tracked separately under WORK-038.
+
 ## 9. Revision History
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.8 | 16 December 2026 | Recorded SOLAV-008 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, clarified free reading access versus public reuse licensing, and synchronized the public status narrative; prior adoptions remain recorded in preceding editions. |
 | 1.7 | 16 December 2026 | Recorded SOLAV-007 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and synchronized the public status narrative; SOLAV-006 and earlier adoptions remain recorded in preceding editions. |
 | 1.6 | 16 December 2026 | Recorded SOLAV-006 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and synchronized the public status narrative; SOLAV-005 adoption and external-journal notice remain recorded in the preceding edition. |
 | 1.5 | 16 December 2026 | Recorded SOLAV-005 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and documented the required notice that SOLAV assessments and publication decisions do not bind or guarantee decisions by external journals or publishers. |
