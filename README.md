@@ -30,6 +30,7 @@ SOLAV-003 defines the independent assessment model, separates private assessment
 | [SOLAV-004 · Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-005 · Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-006 · Research Integrity and Publication Ethics Policy](policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-007 · Authorship, Contributions and AI Use Policy](policies/SOLAV-007-AUTHORSHIP-CONTRIBUTIONS-AND-AI-USE-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-010 · Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | v1.0 · Effective 14 Dec 2026 | ✓ APPROVED / ADOPTED |
 
 SOLAV-004 defines eligibility, operational readiness, official opening announcements, assessment stages, author responses, outcomes, and withdrawal. Its adoption does not open submissions.
@@ -37,6 +38,8 @@ SOLAV-004 defines eligibility, operational readiness, official opening announcem
 SOLAV-005 defines editorial responsibility, reviewer selection and conduct, independence, confidentiality, conflicts of interest, and the handling of review reports. It requires every author-facing outcome to state that a SOLAV assessment or publication decision applies only within SOLAV and does not guarantee or predetermine acceptance or publication by any external journal or publisher.
 
 SOLAV-006 establishes research integrity and publication ethics requirements, distinguishes substantiated misconduct from honest error and scientific disagreement, sets out fair handling of integrity concerns, and protects the scholarly record through proportionate corrective action. It expressly limits any response to SOLAV's authority, expertise, and actual operational capacity.
+
+SOLAV-007 establishes contribution-based authorship, fair recognition of contributors, and proportionate transparency about material AI use. It permits appropriate AI-assisted research and writing without a blanket prohibition or mandatory tool, keeps CRediT optional, and does not create an authorship arbitration or AI-audit service.
 
 ## Current operational notice
 
