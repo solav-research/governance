@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.4  
+**Version:** 1.5  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-16
@@ -44,7 +44,7 @@ A document shall not be considered an adopted policy merely because it appears i
 |---|---|---|---|---|
 | SOLAV-003 | [Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | 1.1 | APPROVED / ADOPTED | Original adoption 2026-12-15; amendment adopted and effective 2026-12-16 |
 | SOLAV-004 | [Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
-| SOLAV-005 | Editorial and Peer Review Policy | — | PLANNED | — |
+| SOLAV-005 | [Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-006 | Research Integrity and Publication Ethics Policy | — | PLANNED | — |
 | SOLAV-007 | Authorship, Contributions and AI Use Policy | — | PLANNED | — |
 
@@ -116,10 +116,13 @@ The Open Research and Scholarly Communication Framework (SOLAV-003), Version 1.1
 
 The Research Submission and Assessment Policy (SOLAV-004), Version 1.0, was adopted and became effective on 16 December 2026. It establishes submission eligibility, verified readiness conditions, limited and officially announced submission periods, assessment stages, author communication, outcomes, withdrawal, and the assessment record delivered directly to the author. Its adoption does not open submissions. No submission window is currently active; formal intake remains closed unless and until SOLAV publishes an official opening announcement following verification of the required operational capacity and safeguards. The Policy does not establish an active submission portal, reviewer network, external partnership, or third-party intermediary service.
 
+The Editorial and Peer Review Policy (SOLAV-005), Version 1.0, was adopted and became effective on 16 December 2026. It establishes case-specific editorial responsibility, the default single-anonymized review model, reviewer selection and independence safeguards, conflicts of interest, review conduct, editorial consideration, confidentiality, and responsible use of research-support tools. It also requires every author-facing assessment outcome to state expressly that SOLAV decisions apply only within SOLAV and do not bind, guarantee, or predetermine any decision by another journal or publisher. Adoption of SOLAV-005 does not open submissions or establish a standing editorial board or reviewer network.
+
 ## 9. Revision History
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.5 | 16 December 2026 | Recorded SOLAV-005 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and documented the required notice that SOLAV assessments and publication decisions do not bind or guarantee decisions by external journals or publishers. |
 | 1.4 | 16 December 2026 | Standardized the public inventory tables so every document category uses the same fields; clarified SOLAV-003's original adoption and amendment dates; and reordered the revision history in descending version sequence. |
 | 1.3 | 16 December 2026 | Recorded SOLAV-003 Version 1.1 and SOLAV-004 Version 1.0 as adopted; linked SOLAV-004; and clarified that policy adoption does not open submissions or establish external intermediary services. |
 | 1.2 | 15 December 2026 | Added a public control rule for sequential identifier allocation, non-reservation of speculative or deferred concepts, full-sequence checks before release, and traceable renumbering. |
