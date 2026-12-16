@@ -442,13 +442,13 @@ Authors and reviewers should be informed of relevant requirements before underta
 
 ### 11.1. Public Accessibility
 
-Research released publicly by SOLAV shall be made openly accessible without mandatory reader charges, subject to the applicable rights, ethical requirements, and licensing arrangements.
+Research released publicly by SOLAV shall be made freely accessible to read without mandatory reader charges, subject to applicable rights, ethical requirements, and licensing arrangements. Free access to read shall not, by itself, be represented as an open reuse license or as permission to reproduce, adapt, distribute, or otherwise reuse the work beyond what is independently permitted.
 
 Public access shall not require the disclosure of personal, confidential, restricted, or ethically protected information.
 
 ### 11.2. Public Research Record
 
-Each public SOLAV Research Release shall have a distinct public record identifying the work, its authors, version, publication status, assessment information, relevant disclosures, and applicable license.
+Each public SOLAV Research Release shall have a distinct public record identifying the work, its authors, version, publication status, assessment information, relevant disclosures, and applicable license. Where a public reuse license is granted, the license and its terms shall be clearly identified. Where no additional reuse license is granted, the public record shall distinguish free reading access from reuse permission.
 
 The public description of the assessment shall accurately identify what was examined and what was outside its scope.
 
@@ -599,7 +599,7 @@ Any material change to the initiative's fundamental commitment to independent, a
 | Version | Date | Revision |
 |---|---|---|
 | 1.1 | 16 December 2026 | Clarified SOLAV's role as limited to independent assessment and any separate SOLAV publication; removed external dossier-transfer and referral functions; established that authors alone control any independent external sharing; disclaimed external agency, brokerage, recommendation, and unestablished third-party relationships. |
-| 1.1 (editorial maintenance) | 16 December 2026 | Updated forward-looking references after adoption of SOLAV-005 and SOLAV-007 and clarified that the existing materiality-based AI disclosure examples concern substantive translation and research-relevant illustrative material; the underlying disclosure threshold and Framework authority remain unchanged. |
+| 1.1 (editorial maintenance) | 16 December 2026 | Updated forward-looking references after adoption of SOLAV-005 and SOLAV-007; clarified materiality-based AI disclosure examples; and distinguished free public reading access from a separate public reuse license following adoption of SOLAV-008. These clarifications preserve the Framework's existing scope and authority. |
 | 1.0 | 15 December 2026 | Initial version, unanimously approved by the founding coordinators and formally adopted for public release under its then-current identifier. |
 
 ---
