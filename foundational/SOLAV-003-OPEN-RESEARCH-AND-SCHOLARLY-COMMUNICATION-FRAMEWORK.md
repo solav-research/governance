@@ -357,7 +357,7 @@ Disclosure requirements shall reflect the substance of the use rather than the n
 
 Routine, non-substantive assistance, such as ordinary spelling, grammar, punctuation, basic proofreading, and minor language corrections, shall not ordinarily require a separate AI-use declaration.
 
-Material use of generative or AI-assisted tools shall be disclosed where it meaningfully contributes to the research or preparation of the submission. This may include substantial rewriting or generation of text, substantive restructuring, translation, literature synthesis, research analysis, code development, interpretation, or the creation of illustrative material.
+Material use of generative or AI-assisted tools shall be disclosed where it meaningfully contributes to the research or preparation of the submission. This may include substantial rewriting or generation of text, substantive restructuring, translation of substantial portions of scholarly content, material literature synthesis, research analysis, code development, interpretation, or the creation of research-relevant illustrative material.
 
 Where AI forms part of the research design, methodology, analysis, or production of research results, its role shall be described sufficiently to permit appropriate understanding, scrutiny, and reproducibility.
 
