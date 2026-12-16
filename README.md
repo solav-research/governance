@@ -19,7 +19,7 @@ SOLAV is an independent, non-commercial initiative advancing open research and s
 |---|---|---|
 | [SOLAV-001 · Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | v1.0 · Effective 11 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-002 · Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | v1.0 · Effective 11 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-003 · Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | v1.1 · Amended 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-003 · Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | v1.1 · Original adoption 15 Dec; amendment adopted and effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 
 SOLAV-003 defines the independent assessment model, separates private assessment from optional publication through SOLAV itself, protects reviewer confidentiality, and clarifies that SOLAV has no external agency, referral, brokerage, or representation role.
 
@@ -83,4 +83,4 @@ Policies and procedures are published only when approved and must not imply that
 **SOLAV Research & Publishing Initiative**  
 *Advancing open research and scholarly communication.*
 
-<sub>README icons: Bootstrap Icons v1.13.1, MIT License. Source and license are included in the [organization profile assets](https://github.com/solav-research/.github/tree/main/profile/assets/bootstrap-icons).</sub>
+<sub>Section icons: [Bootstrap Icons v1.13.1](https://github.com/twbs/icons/tree/v1.13.1/icons), used under the MIT License. The license copy is in the [organization profile assets](https://github.com/solav-research/.github/blob/main/profile/assets/bootstrap-icons/LICENSE.txt).</sub>
