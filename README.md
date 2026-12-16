@@ -28,9 +28,12 @@ SOLAV-003 defines the independent assessment model, separates private assessment
 | Document | Current edition | Status |
 |---|---|---|
 | [SOLAV-004 · Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-005 · Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-010 · Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | v1.0 · Effective 14 Dec 2026 | ✓ APPROVED / ADOPTED |
 
 SOLAV-004 defines eligibility, operational readiness, official opening announcements, assessment stages, author responses, outcomes, and withdrawal. Its adoption does not open submissions.
+
+SOLAV-005 defines editorial responsibility, reviewer selection and conduct, independence, confidentiality, conflicts of interest, and the handling of review reports. It requires every author-facing outcome to state that a SOLAV assessment or publication decision applies only within SOLAV and does not guarantee or predetermine acceptance or publication by any external journal or publisher.
 
 ## Current operational notice
 
