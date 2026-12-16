@@ -6,10 +6,10 @@ SOLAV is an independent, non-commercial initiative advancing open research and s
 
 ## At a glance
 
-- ![Foundations](https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/journal-check.svg) **Foundations** — Charter and governance framework.
-- ![Research model](https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/book-half.svg) **Research model** — Open research and scholarly communication.
-- ![Safeguards](https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/shield-check.svg) **Safeguards** — Privacy, integrity, and responsible practice.
-- ![Participation](https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/people.svg) **Participation** — Accountability, complaints, and accessibility.
+- <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/journal-check.svg#gh-light-mode-only" width="20" height="20" alt="" /> <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/journal-check-dark.svg#gh-dark-mode-only" width="20" height="20" alt="" /> **Foundations** — Charter and governance framework.
+- <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/book-half.svg#gh-light-mode-only" width="20" height="20" alt="" /> <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/book-half-dark.svg#gh-dark-mode-only" width="20" height="20" alt="" /> **Research model** — Open research and scholarly communication.
+- <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/shield-check.svg#gh-light-mode-only" width="20" height="20" alt="" /> <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/shield-check-dark.svg#gh-dark-mode-only" width="20" height="20" alt="" /> **Safeguards** — Privacy, integrity, and responsible practice.
+- <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/people.svg#gh-light-mode-only" width="20" height="20" alt="" /> <img src="https://raw.githubusercontent.com/solav-research/.github/main/profile/assets/bootstrap-icons/people-dark.svg#gh-dark-mode-only" width="20" height="20" alt="" /> **Participation** — Accountability, complaints, and accessibility.
 
 ## Adopted documents
 
