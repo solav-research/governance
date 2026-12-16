@@ -19,9 +19,9 @@ SOLAV is an independent, non-commercial initiative advancing open research and s
 |---|---|---|
 | [SOLAV-001 · Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | v1.0 · Effective 11 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-002 · Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | v1.0 · Effective 11 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-003 · Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | v1.1 · Original adoption 15 Dec; amendment adopted and effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-003 · Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | v1.2 · Original adoption 15 Dec; amendment adopted and effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 
-SOLAV-003 defines the independent assessment model, separates private assessment from optional publication through SOLAV itself, protects reviewer confidentiality, and clarifies that SOLAV has no external agency, referral, brokerage, or representation role.
+SOLAV-003 defines the independent assessment model, separates private assessment from optional publication through SOLAV itself, protects reviewer confidentiality, and clarifies that SOLAV has no external agency, referral, brokerage, or representation role. Its v1.2 edition synchronizes supporting-policy references with SOLAV-009 and SOLAV-010 without changing the Framework's substantive scope.
 
 ### Operational and safeguards policies
 
