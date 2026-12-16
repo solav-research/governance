@@ -2,10 +2,11 @@
 
 **Document ID:** SOLAV-008  
 **Document Type:** Copyright, Licensing and Reuse Policy  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** APPROVED / ADOPTED  
 **Classification:** PUBLIC  
 **Prepared:** 16 December 2026  
+**Last Updated:** 16 December 2026  
 **Adoption Date:** 16 December 2026  
 **Effective Date:** 16 December 2026  
 **Approval Authority:** Founder & Initial Initiative Coordinator, following consideration of founding-coordinator review and authorization to adopt and publish the Policy
@@ -758,6 +759,7 @@ The adoption of this Policy shall not, by itself, open submissions, establish a 
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.1 | 16 December 2026 | Synchronized the SOLAV-009 reference status with its adoption; no substantive change to copyright or licensing requirements. |
 | 1.0 | 16 December 2026 | Initial version formally adopted. |
 
 ---
@@ -773,7 +775,7 @@ The adoption of this Policy shall not, by itself, open submissions, establish a 
 - SOLAV-005 — Editorial and Peer Review Policy.
 - SOLAV-006 — Research Integrity and Publication Ethics Policy.
 - SOLAV-007 — Authorship, Contributions and AI Use Policy.
-- SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy (planned).
+- SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy.
 - SOLAV-010 — Privacy and Data Stewardship Policy.
 - SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy (planned).
 
