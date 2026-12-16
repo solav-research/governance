@@ -2,11 +2,11 @@
 
 **Document ID:** SOLAV-005  
 **Document Type:** Editorial and Peer Review Policy  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** APPROVED / ADOPTED  
 **Classification:** PUBLIC  
 **Prepared:** 16 December 2026  
-**Last Updated:** 16 December 2026  
+**Last Updated:** 16 December 2026
 **Adoption Date:** 16 December 2026  
 **Effective Date:** 16 December 2026  
 **Approval Authority:** Founder & Initial Initiative Coordinator, following consideration of the relevant founding-coordinator views
@@ -705,6 +705,7 @@ The adoption or amendment of this Policy shall not by itself open submissions or
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.1 | 16 December 2026 | Synchronized SOLAV-006, SOLAV-007, and SOLAV-009 reference statuses with their adoption; no substantive change to editorial requirements. |
 | 1.0 | 16 December 2026 | First formally adopted edition. Establishes case-specific editorial responsibility, reviewer selection and conduct, single-anonymized review, conflict safeguards, editorial decisions, confidentiality, responsible AI use, and explicit notice that SOLAV outcomes do not determine decisions by external journals or publishers. |
 
 ---
@@ -717,10 +718,10 @@ The adoption or amendment of this Policy shall not by itself open submissions or
 - SOLAV-002 — Governance Framework.
 - SOLAV-003 — Open Research and Scholarly Communication Framework.
 - SOLAV-004 — Research Submission and Assessment Policy.
-- SOLAV-006 — Research Integrity and Publication Ethics Policy (planned).
-- SOLAV-007 — Authorship, Contributions and AI Use Policy (planned).
+- SOLAV-006 — Research Integrity and Publication Ethics Policy.
+- SOLAV-007 — Authorship, Contributions and AI Use Policy.
 - SOLAV-008 — Copyright, Licensing and Reuse Policy.
-- SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy (planned).
+- SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy.
 - SOLAV-010 — Privacy and Data Stewardship Policy.
 - SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy (planned).
 
