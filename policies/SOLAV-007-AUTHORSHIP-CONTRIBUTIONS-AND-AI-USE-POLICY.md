@@ -2,10 +2,11 @@
 
 **Document ID:** SOLAV-007  
 **Document Type:** Authorship, Contributions and AI Use Policy  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** APPROVED / ADOPTED  
 **Classification:** PUBLIC  
 **Prepared:** 16 December 2026  
+**Last Updated:** 16 December 2026  
 **Adoption Date:** 16 December 2026  
 **Effective Date:** 16 December 2026  
 **Approval Authority:** Founder & Initial Initiative Coordinator, following consideration of founding-coordinator review and approval of the Policy's guiding principles
@@ -646,6 +647,7 @@ Amendments shall follow the adopted governance and document-control procedures.
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.1 | 16 December 2026 | Synchronized the SOLAV-009 reference status with its adoption; no substantive change to authorship or AI-use requirements. |
 | 1.0 | 16 December 2026 | Initial version formally adopted. |
 
 ---
@@ -661,7 +663,7 @@ Amendments shall follow the adopted governance and document-control procedures.
 - SOLAV-005 — Editorial and Peer Review Policy.
 - SOLAV-006 — Research Integrity and Publication Ethics Policy.
 - SOLAV-008 — Copyright, Licensing and Reuse Policy.
-- SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy (planned).
+- SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy.
 - SOLAV-010 — Privacy and Data Stewardship Policy.
 - SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy (planned).
 
