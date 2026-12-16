@@ -599,7 +599,7 @@ Any material change to the initiative's fundamental commitment to independent, a
 | Version | Date | Revision |
 |---|---|---|
 | 1.1 | 16 December 2026 | Clarified SOLAV's role as limited to independent assessment and any separate SOLAV publication; removed external dossier-transfer and referral functions; established that authors alone control any independent external sharing; disclaimed external agency, brokerage, recommendation, and unestablished third-party relationships. |
-| 1.1 (editorial maintenance) | 16 December 2026 | Updated forward-looking references after adoption of SOLAV-005 and SOLAV-007; no substantive change to the Framework's meaning, requirements, or authority. |
+| 1.1 (editorial maintenance) | 16 December 2026 | Updated forward-looking references after adoption of SOLAV-005 and SOLAV-007 and clarified that the existing materiality-based AI disclosure examples concern substantive translation and research-relevant illustrative material; the underlying disclosure threshold and Framework authority remain unchanged. |
 | 1.0 | 15 December 2026 | Initial version, unanimously approved by the founding coordinators and formally adopted for public release under its then-current identifier. |
 
 ---
