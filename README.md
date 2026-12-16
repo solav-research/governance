@@ -31,6 +31,7 @@ SOLAV-003 defines the independent assessment model, separates private assessment
 | [SOLAV-005 · Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-006 · Research Integrity and Publication Ethics Policy](policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-007 · Authorship, Contributions and AI Use Policy](policies/SOLAV-007-AUTHORSHIP-CONTRIBUTIONS-AND-AI-USE-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-008 · Copyright, Licensing and Reuse Policy](policies/SOLAV-008-COPYRIGHT-LICENSING-AND-REUSE-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-010 · Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | v1.0 · Effective 14 Dec 2026 | ✓ APPROVED / ADOPTED |
 
 SOLAV-004 defines eligibility, operational readiness, official opening announcements, assessment stages, author responses, outcomes, and withdrawal. Its adoption does not open submissions.
@@ -40,6 +41,8 @@ SOLAV-005 defines editorial responsibility, reviewer selection and conduct, inde
 SOLAV-006 establishes research integrity and publication ethics requirements, distinguishes substantiated misconduct from honest error and scientific disagreement, sets out fair handling of integrity concerns, and protects the scholarly record through proportionate corrective action. It expressly limits any response to SOLAV's authority, expertise, and actual operational capacity.
 
 SOLAV-007 establishes contribution-based authorship, fair recognition of contributors, and proportionate transparency about material AI use. It permits appropriate AI-assisted research and writing without a blanket prohibition or mandatory tool, keeps CRediT optional, and does not create an authorship arbitration or AI-audit service.
+
+SOLAV-008 distinguishes copyright ownership, permission for private assessment, non-exclusive publication permission, and public reuse licensing. It protects authors from mandatory copyright transfer or exclusive publishing requirements, leaves public-license selection to the rights holder, and distinguishes free reading access from permission to reuse.
 
 ## Current operational notice
 
