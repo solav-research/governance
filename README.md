@@ -28,11 +28,12 @@ SOLAV-003 defines the independent assessment model, separates private assessment
 | Document | Current edition | Status |
 |---|---|---|
 | [SOLAV-004 · Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-005 · Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-006 · Research Integrity and Publication Ethics Policy](policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-007 · Authorship, Contributions and AI Use Policy](policies/SOLAV-007-AUTHORSHIP-CONTRIBUTIONS-AND-AI-USE-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-008 · Copyright, Licensing and Reuse Policy](policies/SOLAV-008-COPYRIGHT-LICENSING-AND-REUSE-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-010 · Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | v1.0 · Effective 14 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-005 · Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | v1.1 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-006 · Research Integrity and Publication Ethics Policy](policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | v1.1 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-007 · Authorship, Contributions and AI Use Policy](policies/SOLAV-007-AUTHORSHIP-CONTRIBUTIONS-AND-AI-USE-POLICY.md) | v1.1 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-008 · Copyright, Licensing and Reuse Policy](policies/SOLAV-008-COPYRIGHT-LICENSING-AND-REUSE-POLICY.md) | v1.1 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-009 · Conflicts of Interest, Funding and Transparency Policy](policies/SOLAV-009-CONFLICTS-OF-INTEREST-FUNDING-AND-TRANSPARENCY-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-010 · Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | v1.1 · Original adoption 14 Dec; amendment effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 
 SOLAV-004 defines eligibility, operational readiness, official opening announcements, assessment stages, author responses, outcomes, and withdrawal. Its adoption does not open submissions.
 
@@ -43,6 +44,10 @@ SOLAV-006 establishes research integrity and publication ethics requirements, di
 SOLAV-007 establishes contribution-based authorship, fair recognition of contributors, and proportionate transparency about material AI use. It permits appropriate AI-assisted research and writing without a blanket prohibition or mandatory tool, keeps CRediT optional, and does not create an authorship arbitration or AI-audit service.
 
 SOLAV-008 distinguishes copyright ownership, permission for private assessment, non-exclusive publication permission, and public reuse licensing. It protects authors from mandatory copyright transfer or exclusive publishing requirements, leaves public-license selection to the rights holder, and distinguishes free reading access from permission to reuse.
+
+SOLAV-009 establishes conflict disclosure and management, research funding transparency, donor confidentiality, in-kind support and asset custody safeguards, and controls for reimbursements and personal benefits. Its adoption does not authorize fundraising or financial transactions. SOLAV-010 v1.1 adds explicit safeguards for confidential internal and financial records and a careful process for external requests, while acknowledging the limits of SOLAV's control over independent service providers. Neither policy promises absolute immunity from valid mandatory processes or provider-level disclosure.
+
+SOLAV-005 through SOLAV-008 were updated to v1.1 solely to synchronize adopted-policy cross-references; their substantive requirements remain unchanged.
 
 ## Current operational notice
 
