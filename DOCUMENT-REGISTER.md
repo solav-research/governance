@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.5  
+**Version:** 1.6  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-16
@@ -45,7 +45,7 @@ A document shall not be considered an adopted policy merely because it appears i
 | SOLAV-003 | [Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | 1.1 | APPROVED / ADOPTED | Original adoption 2026-12-15; amendment adopted and effective 2026-12-16 |
 | SOLAV-004 | [Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-005 | [Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
-| SOLAV-006 | Research Integrity and Publication Ethics Policy | — | PLANNED | — |
+| SOLAV-006 | [Research Integrity and Publication Ethics Policy](policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-007 | Authorship, Contributions and AI Use Policy | — | PLANNED | — |
 
 ## 5. Rights, Transparency and Community
@@ -118,10 +118,13 @@ The Research Submission and Assessment Policy (SOLAV-004), Version 1.0, was adop
 
 The Editorial and Peer Review Policy (SOLAV-005), Version 1.0, was adopted and became effective on 16 December 2026. It establishes case-specific editorial responsibility, the default single-anonymized review model, reviewer selection and independence safeguards, conflicts of interest, review conduct, editorial consideration, confidentiality, and responsible use of research-support tools. It also requires every author-facing assessment outcome to state expressly that SOLAV decisions apply only within SOLAV and do not bind, guarantee, or predetermine any decision by another journal or publisher. Adoption of SOLAV-005 does not open submissions or establish a standing editorial board or reviewer network.
 
+The Research Integrity and Publication Ethics Policy (SOLAV-006), Version 1.0, was adopted and became effective on 16 December 2026. It establishes requirements for responsible research practices, research ethics, misconduct and other unacceptable practices, fair handling of integrity concerns, correction of the scholarly record, and capacity-based limits on SOLAV's actions. It distinguishes a finding of misconduct from proportionate action to correct or withhold unreliable or ethically unacceptable work. Its adoption does not open submissions or establish an investigative office, standing panel, or guaranteed investigation service.
+
 ## 9. Revision History
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.6 | 16 December 2026 | Recorded SOLAV-006 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and synchronized the public status narrative; SOLAV-005 adoption and external-journal notice remain recorded in the preceding edition. |
 | 1.5 | 16 December 2026 | Recorded SOLAV-005 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and documented the required notice that SOLAV assessments and publication decisions do not bind or guarantee decisions by external journals or publishers. |
 | 1.4 | 16 December 2026 | Standardized the public inventory tables so every document category uses the same fields; clarified SOLAV-003's original adoption and amendment dates; and reordered the revision history in descending version sequence. |
 | 1.3 | 16 December 2026 | Recorded SOLAV-003 Version 1.1 and SOLAV-004 Version 1.0 as adopted; linked SOLAV-004; and clarified that policy adoption does not open submissions or establish external intermediary services. |
