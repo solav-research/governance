@@ -408,7 +408,7 @@ Reviewers and editors remain responsible for their own reasoning, reports, recom
 
 AI-generated assessments or detection results shall not, by themselves, constitute conclusive evidence of research misconduct or justify an adverse decision. Any concern shall be examined through appropriate human review and fair procedures.
 
-Detailed requirements for reviewers and editors are established in SOLAV-005. Further requirements for authors and AI use are to be established in SOLAV-007.
+Detailed requirements for reviewers and editors are established in SOLAV-005. Further requirements for authors and AI use are established in SOLAV-007.
 
 ## 10. Submission Accessibility and Scholarly Communication
 
@@ -599,7 +599,7 @@ Any material change to the initiative's fundamental commitment to independent, a
 | Version | Date | Revision |
 |---|---|---|
 | 1.1 | 16 December 2026 | Clarified SOLAV's role as limited to independent assessment and any separate SOLAV publication; removed external dossier-transfer and referral functions; established that authors alone control any independent external sharing; disclaimed external agency, brokerage, recommendation, and unestablished third-party relationships. |
-| 1.1 (editorial maintenance) | 16 December 2026 | Updated forward-looking references to the Editorial and Peer Review Policy after its adoption; no substantive change to the Framework's meaning, requirements, or authority. |
+| 1.1 (editorial maintenance) | 16 December 2026 | Updated forward-looking references after adoption of SOLAV-005 and SOLAV-007; no substantive change to the Framework's meaning, requirements, or authority. |
 | 1.0 | 15 December 2026 | Initial version, unanimously approved by the founding coordinators and formally adopted for public release under its then-current identifier. |
 
 ---
