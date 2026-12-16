@@ -46,7 +46,7 @@ A document shall not be considered an adopted policy merely because it appears i
 | SOLAV-004 | [Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-005 | [Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-006 | [Research Integrity and Publication Ethics Policy](policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
-| SOLAV-007 | Authorship, Contributions and AI Use Policy | — | PLANNED | — |
+| SOLAV-007 | [Authorship, Contributions and AI Use Policy](policies/SOLAV-007-AUTHORSHIP-CONTRIBUTIONS-AND-AI-USE-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
 
 ## 5. Rights, Transparency and Community
 
@@ -120,10 +120,13 @@ The Editorial and Peer Review Policy (SOLAV-005), Version 1.0, was adopted and b
 
 The Research Integrity and Publication Ethics Policy (SOLAV-006), Version 1.0, was adopted and became effective on 16 December 2026. It establishes requirements for responsible research practices, research ethics, misconduct and other unacceptable practices, fair handling of integrity concerns, correction of the scholarly record, and capacity-based limits on SOLAV's actions. It distinguishes a finding of misconduct from proportionate action to correct or withhold unreliable or ethically unacceptable work. Its adoption does not open submissions or establish an investigative office, standing panel, or guaranteed investigation service.
 
+The Authorship, Contributions and AI Use Policy (SOLAV-007), Version 1.0, was adopted and became effective on 16 December 2026. It establishes contribution-based authorship, fair recognition, optional use of CRediT, proportionate disclosure of material AI assistance, human accountability, and safeguards for confidential material. It does not impose a blanket AI prohibition, mandatory software, exhaustive prompt logs, or an authorship arbitration service.
+
 ## 9. Revision History
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.7 | 16 December 2026 | Recorded SOLAV-007 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and synchronized the public status narrative; SOLAV-006 and earlier adoptions remain recorded in preceding editions. |
 | 1.6 | 16 December 2026 | Recorded SOLAV-006 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and synchronized the public status narrative; SOLAV-005 adoption and external-journal notice remain recorded in the preceding edition. |
 | 1.5 | 16 December 2026 | Recorded SOLAV-005 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and documented the required notice that SOLAV assessments and publication decisions do not bind or guarantee decisions by external journals or publishers. |
 | 1.4 | 16 December 2026 | Standardized the public inventory tables so every document category uses the same fields; clarified SOLAV-003's original adoption and amendment dates; and reordered the revision history in descending version sequence. |
