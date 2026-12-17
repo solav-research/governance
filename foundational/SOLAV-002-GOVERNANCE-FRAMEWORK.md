@@ -1299,7 +1299,7 @@ Participants shall not be penalized merely for expressing a reasoned disagreemen
 
 Consultation channels may be subject to proportionate moderation and reasonable safeguards against abuse, spam, impersonation, and disclosure of private or confidential information.
 
-Personal information and sensitive submissions shall be handled according to the applicable privacy and data stewardship policies.
+Personal information and sensitive submissions shall be handled according to the applicable privacy and data stewardship policies. The detailed community-conduct, inclusive-participation, and accessibility standards are established in SOLAV-012 — Community Guidelines and Accessibility Policy.
 
 ## 8.10. Documentation and Continuous Engagement
 
@@ -2753,13 +2753,14 @@ Matters within its scope may include:
 - Disagreements concerning administrative or operational decisions.
 - Other material concerns affecting the initiative's integrity or participants.
 
-Complaints concerning specific scholarly, editorial, ethical, privacy, or technical matters shall be directed to the procedures most appropriate to their nature.
+Complaints concerning specific scholarly, editorial, ethical, privacy, community-conduct, accessibility, or technical matters shall be handled under the procedures most appropriate to their nature.
 
 In particular:
 
-- Complaints concerning editorial decisions, publication procedures, corrections, or retractions shall be handled under the relevant editorial and publication policies.
-- Allegations of research misconduct or publication ethics violations shall be handled under the applicable research integrity procedures.
-- Personal data and privacy concerns shall be handled under the relevant privacy and data stewardship policies.
+- Complaints concerning editorial decisions, publication procedures, corrections, appeals, or retractions shall follow SOLAV-011 together with the relevant editorial and publication policies.
+- Allegations of research misconduct or publication ethics violations shall be handled under SOLAV-006, with complaint intake and procedural handling under SOLAV-011 where applicable.
+- Personal data and privacy concerns shall be handled under SOLAV-010, with the complaint procedure in SOLAV-011 applied where the concern is submitted as a complaint.
+- Concerns about community conduct, inclusive participation, or accessibility shall be assessed against the standards in SOLAV-012 and handled through SOLAV-011 where a formal complaint is raised.
 - Digital security incidents shall be addressed under the applicable technical security and incident response procedures.
 
 Where a complaint involves multiple areas, the relevant procedures may operate together, provided that responsibilities and decision-making authority remain clear.
@@ -2790,11 +2791,15 @@ However, anonymity may limit the ability to request clarification, obtain suppor
 
 No individual shall be required to disclose unnecessary personal information merely to raise a legitimate concern.
 
-Until a dedicated confidential complaints channel is configured and publicly identified, an interim written intake route shall operate as follows: a complaint may be sent privately through an existing direct communication channel already available to the complainant to any founding coordinator who is not the subject of the complaint and has no material conflict of interest. Where the complaint concerns the founder, it shall be directed to a non-conflicted founding coordinator. Where it concerns another coordinator, it shall be directed to the founder or another non-conflicted coordinator. The recipient shall acknowledge receipt as soon as reasonably practicable, restrict access to the information, make a record of the complaint, and arrange impartial routing under this section.
+Formal complaints, appeals, and scholarly-record concerns shall be submitted and handled in accordance with SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy. The currently designated public complaint-intake route is **solav.complaints@tuta.io**, as identified in SOLAV-011 and the public governance information.
 
-A public GitHub issue, public comment, or other public post shall not be used to disclose confidential allegations, personal data, or supporting evidence. Where a complainant has no existing private contact route, they may use a public channel only to request a private submission route without disclosing the substance or identifying details of the complaint. SOLAV shall not describe a dedicated public complaints channel as operational until one has actually been configured and tested.
+A complaint concerning the Founder shall not disclose its substance or identifying details through the public mailbox. It shall instead be directed privately to a non-conflicted founding coordinator through an existing direct private contact route. Where no suitable private route is available, the public mailbox may be used only to request instructions for private submission, without disclosing the substance of the matter or identifying details. A person who is the subject of a complaint, or who has a material conflict of interest, shall not control its handling or outcome.
 
-The detailed permanent submission channels and procedures shall be reflected in the relevant operational documentation.
+Where a complaint concerns another coordinator or the person ordinarily responsible for receiving or handling it, the matter shall be routed to an appropriately authorized, non-conflicted individual under SOLAV-011. If no suitable arrangement can be secured, the relevant procedural limitations shall be addressed under that Policy.
+
+A public GitHub issue, public comment, or other public post shall not be used to disclose confidential allegations, personal data, or supporting evidence. A public channel may be used only to request private submission instructions where no suitable private route is available, without disclosing the substance of the matter or identifying details.
+
+The detailed intake, routing, confidentiality, response, and appeal procedures are established in SOLAV-011 and shall be applied consistently with SOLAV-010 and the other relevant policies.
 
 ## 14.4. Fair and Impartial Handling
 
@@ -2961,28 +2966,17 @@ The outcome should be communicated to the relevant individuals in an appropriate
 
 ## 14.11. Appeals and Reconsideration
 
-Individuals materially affected by the outcome of a formal complaint may request reconsideration where there are reasonable grounds.
+Individuals materially affected by the outcome of a formal complaint may seek an appeal or reconsideration in accordance with SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy.
 
-Such grounds may include:
+The eligible grounds for an appeal, its submission period, review arrangements, and possible outcomes shall be those established in SOLAV-011. These include a material procedural error that could have affected the outcome; relevant evidence that was available but was not reasonably considered; a material conflict of interest or failure to manage a disclosed conflict; a significant misapplication or misinterpretation of an applicable SOLAV policy; or a decision not reasonably supported by its stated reasons or the information available at the time.
 
-- Significant new evidence.
-- A material procedural irregularity.
-- A failure to consider relevant information.
-- An undisclosed conflict of interest.
-- A materially disproportionate outcome.
-- A demonstrable error in the interpretation or application of the relevant provisions.
+A disagreement with a reasoned decision, without identifying an eligible ground under SOLAV-011, shall not by itself establish a basis for appeal.
 
-Requests for reconsideration should identify the grounds relied upon and any relevant supporting information.
+Where practicable, an appeal shall be reviewed by an appropriately authorized, non-conflicted individual who did not make the original decision. No individual shall be the sole authority reviewing an outcome directly involving their own conduct or interests.
 
-Where practicable, reconsideration shall be undertaken by an individual or review arrangement that is sufficiently independent from the original decision.
+For matters concerning the Founder or the Founder's active coordinating responsibilities, the additional safeguards in Section 13 shall apply alongside the procedures in SOLAV-011.
 
-No individual shall be the sole authority reviewing an outcome directly involving their own conduct or interests.
-
-For matters concerning the founder, Section 13 shall take precedence where it establishes additional or more protective procedures.
-
-The submission of an appeal shall not automatically suspend every protective or operational measure already in place.
-
-Any continuing measures shall be reviewed according to their necessity and proportionality.
+The submission of an appeal shall not automatically suspend every protective or operational measure already in place. Any continuing measures shall be reviewed according to their necessity and proportionality.
 
 ## 14.12. Confidentiality and Protection Against Retaliation
 
@@ -3369,17 +3363,28 @@ This section shall be interpreted in a manner that enables responsible developme
 
 ---
 
+## Revision History
+
+| Version | Date | Revision |
+|---|---|---|
+| 1.1 | 17 December 2026 | Editorial and procedural alignment with SOLAV-011 and SOLAV-012: clarified the current public complaints intake route and confidential fallback routing; aligned complaint-related reconsideration with the specific appeal grounds and process in SOLAV-011; and added a supporting reference to SOLAV-012 for community conduct and accessibility. The amendment does not change governance decision rights, delegated authority, or the founder safeguards. |
+| 1.0 | 11 December 2026 | First formally adopted edition of the SOLAV Governance Framework. |
+
 **Document control**
 
 - Document ID: SOLAV-002
 - Document Type: Governance Framework
 - Classification: PUBLIC
-- Version: 1.0
+- Version: 1.1
 - Status: APPROVED / ADOPTED
 - Substantive Review: Completed
-- Adoption Date: 11 December 2026
-- Effective Date: 11 December 2026
+- Original Adoption Date: 11 December 2026
+- Original Effective Date: 11 December 2026
+- Amendment Adoption Date: 17 December 2026
+- Amendment Effective Date: 17 December 2026
+- Last Updated: 17 December 2026
 - Approval Authority: Founder & Initial Initiative Coordinator, following founding-team consultation and consensus.
 - Approval Method: Appropriately attributable digital consultation records are accepted; physical signatures are not required.
-- Adoption Record: SOLAV-DEC-003 in the internal Decision Log.
+- Original Adoption Record: SOLAV-DEC-003 in the internal Decision Log.
+- Amendment Record: SOLAV-DEC-018 in the internal Decision Log.
 
