@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.13  
+**Version:** 1.14  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-17
@@ -56,7 +56,7 @@ A document shall not be considered an adopted policy merely because it appears i
 | SOLAV-009 | [Conflicts of Interest, Funding and Transparency Policy](policies/SOLAV-009-CONFLICTS-OF-INTEREST-FUNDING-AND-TRANSPARENCY-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-010 | [Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | 1.1 | APPROVED / ADOPTED | Original adoption 2026-12-14; amendment adopted and effective 2026-12-16 |
 | SOLAV-011 | [Complaints, Appeals, Corrections and Retractions Policy](policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md) | 1.1 | APPROVED / ADOPTED | 2026-12-17 |
-| SOLAV-012 | [Community Guidelines and Accessibility Policy](policies/SOLAV-012-COMMUNITY-GUIDELINES-AND-ACCESSIBILITY-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-17 |
+| SOLAV-012 | [Community Guidelines and Accessibility Policy](policies/SOLAV-012-COMMUNITY-GUIDELINES-AND-ACCESSIBILITY-POLICY.md) | 1.1 | APPROVED / ADOPTED | 2026-12-17 |
 
 ## 6. Development Principles
 
@@ -129,12 +129,13 @@ SOLAV-005, SOLAV-006, SOLAV-007, and SOLAV-008 were updated to Version 1.1 on 16
 
 The Complaints, Appeals, Corrections and Retractions Policy (SOLAV-011), Version 1.1, was adopted and became effective on 17 December 2026. Version 1.1 adds a direct cross-reference to SOLAV-012 for matters involving community conduct and accessibility; it does not change the complaint, appeal, correction, or retraction procedures. The Policy establishes conflict-aware complaint and appeal routes, proportionate internal service targets, and procedures for correction notices, expressions of concern, and retractions. Its time targets are SOLAV operating targets rather than COPE-mandated deadlines or guaranteed response periods.
 
-The Community Guidelines and Accessibility Policy (SOLAV-012), Version 1.0, was adopted and became effective on 17 December 2026. It establishes standards for respectful and responsible conduct, protects constructive scholarly disagreement, and sets principles for inclusive participation, accessible communication, and accessible information and documents. Its implementation is integrated into the responsibilities and capabilities established under SOLAV-002 and the relevant operational policies.
+The Community Guidelines and Accessibility Policy (SOLAV-012), Version 1.1, was adopted and became effective on 17 December 2026. Version 1.1 records the revision history and clarifies the boundary between conduct-related measures concerning non-scholarly material and the separate procedures governing corrections, retractions, privacy, and scholarly-record preservation. The Policy establishes standards for respectful and responsible conduct, protects constructive scholarly disagreement, and sets principles for inclusive participation, accessible communication, and accessible information and documents. Its implementation is integrated into the responsibilities and capabilities established under SOLAV-002 and the relevant operational policies.
 
 ## 9. Revision History
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.14 | 17 December 2026 | Recorded the SOLAV-012 v1.1 editorial amendment and synchronized its current edition in the public inventory and status narrative. |
 | 1.13 | 17 December 2026 | Reconciled inventory version fields with the authoritative current editions of SOLAV-003, SOLAV-005, and SOLAV-006 after cross-reference maintenance; corrected the SOLAV-003 version narrative. No substantive policy requirements were changed by this register correction. |
 | 1.12 | 17 December 2026 | Recorded SOLAV-012 v1.0 as adopted; updated SOLAV-011 to v1.1 and SOLAV-003, SOLAV-005, and SOLAV-006 to their current cross-reference editions; synchronized the public policy index and current-status narrative. |
 | 1.10 | 16 December 2026 | Updated SOLAV-003 to Version 1.2 to align its supporting-policy references with SOLAV-009 and amended SOLAV-010; synchronized the public index and status narrative. No change was made to the Framework's research model or substantive scope. |
