@@ -1,11 +1,14 @@
 # SOLAV-002 — Governance Framework
 
 **Document ID:** SOLAV-002  
-**Version:** 1.0  
+**Version:** 1.2  
 **Status:** APPROVED / ADOPTED  
 **Substantive Review:** Completed  
-**Adoption Date:** 11 December 2026  
-**Effective Date:** 11 December 2026  
+**Original Adoption Date:** 11 December 2026  
+**Original Effective Date:** 11 December 2026  
+**Amendment Adoption Date:** 17 December 2026  
+**Amendment Effective Date:** 17 December 2026  
+**Last Updated:** 17 December 2026  
 **Approval Authority:** Founder & Initial Initiative Coordinator, following founding-team consultation and consensus
 
 ---
