@@ -35,7 +35,7 @@ SOLAV-003 defines the independent assessment model, separates private assessment
 | [SOLAV-009 · Conflicts of Interest, Funding and Transparency Policy](policies/SOLAV-009-CONFLICTS-OF-INTEREST-FUNDING-AND-TRANSPARENCY-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-010 · Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | v1.1 · Original adoption 14 Dec; amendment effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-011 · Complaints, Appeals, Corrections and Retractions Policy](policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md) | v1.1 · Effective 17 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-012 · Community Guidelines and Accessibility Policy](policies/SOLAV-012-COMMUNITY-GUIDELINES-AND-ACCESSIBILITY-POLICY.md) | v1.0 · Effective 17 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-012 · Community Guidelines and Accessibility Policy](policies/SOLAV-012-COMMUNITY-GUIDELINES-AND-ACCESSIBILITY-POLICY.md) | v1.1 · Effective 17 Dec 2026 | ✓ APPROVED / ADOPTED |
 
 SOLAV-004 defines eligibility, operational readiness, official opening announcements, assessment stages, author responses, outcomes, and withdrawal. Its adoption does not open submissions.
 
@@ -51,7 +51,7 @@ SOLAV-009 establishes conflict disclosure and management, research funding trans
 
 SOLAV-011 v1.1 establishes a fair, conflict-aware process for complaints and appeals, and for correcting the scholarly record through correction notices, expressions of concern, or retractions where justified. It distinguishes an allegation from a finding, an appeal from ordinary scholarly disagreement, and correction from retraction. Its 17 December cross-reference update links it to SOLAV-012 without changing its procedures. Its time targets are proportionate SOLAV operating targets and are not represented as deadlines mandated by COPE.
 
-SOLAV-012 v1.0 sets standards for respectful participation and responsible conduct, protects reasoned scholarly criticism and disagreement, and guides the preparation of accessible information and documents. It applies to SOLAV-related activities and integrates accessibility and inclusive participation into existing governance responsibilities.
+SOLAV-012 v1.1 sets standards for respectful participation and responsible conduct, protects reasoned scholarly criticism and disagreement, and guides the preparation of accessible information and documents. Its v1.1 editorial amendment adds revision history and clarifies that conduct-related measures do not bypass the scholarly-record procedures in SOLAV-011. It applies to SOLAV-related activities and integrates accessibility and inclusive participation into existing governance responsibilities.
 
 SOLAV-005 through SOLAV-008 received v1.1 editorial cross-reference updates on 16 December 2026. On 17 December, SOLAV-003 v1.3 and SOLAV-005 and SOLAV-006 v1.2 received further supporting-policy cross-reference updates, and SOLAV-011 v1.1 was aligned with SOLAV-012. These updates do not change the substantive requirements of the affected policies.
 
