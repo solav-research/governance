@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.16  
+**Version:** 1.17  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-17
@@ -36,7 +36,7 @@ A document shall not be considered an adopted policy merely because it appears i
 | ID | Document | Version | Status | Adoption / Effective Date |
 |---|---|---|---|---|
 | SOLAV-001 | [Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | 1.0 | APPROVED / ADOPTED | 2026-12-11 |
-| SOLAV-002 | [Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | 1.1 | APPROVED / ADOPTED | Original adoption and effective date 2026-12-11; amendment adopted and effective 2026-12-17 |
+| SOLAV-002 | [Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | 1.2 | APPROVED / ADOPTED | Original adoption and effective date 2026-12-11; amendments adopted and effective 2026-12-17 |
 
 ## 4. Research and Scholarly Communication
 
@@ -92,7 +92,7 @@ SOLAV Research & Publishing Initiative is in its initial establishment and docum
 
 The Founding Charter (SOLAV-001), Version 1.0, was formally adopted on 11 December 2026 and is effective from that date. The public review has concluded; the official review issue received no comments and was closed on 11 December 2026.
 
-The Governance Framework (SOLAV-002), Version 1.1, retains its original adoption and effective date of 11 December 2026. Its 17 December 2026 amendment aligns the high-level complaint-routing and reconsideration provisions with SOLAV-011 and the community-conduct and accessibility standards in SOLAV-012; it clarifies the current public intake route and confidential fallback for conflicted matters. The amendment does not change the governance model, decision rights, delegation arrangements, or founder safeguards. The original Version 1.0 was adopted following founding-team consultation and consensus. During Phase I, the Founder & Initial Initiative Coordinator issues the final adoption decision after confirming that the required consultation and consensus have been reached. Appropriately attributable digital consultation records are accepted; physical signatures are not required.
+The Governance Framework (SOLAV-002), Version 1.2, retains its original adoption and effective date of 11 December 2026. Its 17 December 2026 amendments align the high-level complaint-routing and reconsideration provisions with SOLAV-011 and the community-conduct and accessibility standards in SOLAV-012; clarify the current public intake route and confidential fallback for conflicted matters; distinguish the designated complaints email from publicly visible discussion channels; and add direct cross-document links. These amendments do not change the governance model, decision rights, delegation arrangements, or founder safeguards. The original Version 1.0 was adopted following founding-team consultation and consensus. During Phase I, the Founder & Initial Initiative Coordinator issues the final adoption decision after confirming that the required consultation and consensus have been reached. Appropriately attributable digital consultation records are accepted; physical signatures are not required.
 
 The public review invitation has been closed. Its historical record remains available at:
 
@@ -135,6 +135,7 @@ The Community Guidelines and Accessibility Policy (SOLAV-012), Version 1.1, was 
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.17 | 17 December 2026 | Recorded SOLAV-002 Version 1.2, clarifying the distinction between the designated complaint-intake email and public discussion channels and adding direct links to SOLAV-011 and SOLAV-012; synchronized the current edition in the public inventory and narrative. |
 | 1.16 | 17 December 2026 | Recorded SOLAV-002 Version 1.1 following its editorial and procedural alignment with SOLAV-011 and SOLAV-012; updated its current version and original/amendment dates in the public inventory and status narrative. |
 | 1.15 | 17 December 2026 | Restored the distinct 1.11 revision-history entry for the adoption and initial publication of SOLAV-011, preserving the document register's sequential history. |
 | 1.14 | 17 December 2026 | Recorded the SOLAV-012 v1.1 editorial amendment and synchronized its current edition in the public inventory and status narrative. |
