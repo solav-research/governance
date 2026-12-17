@@ -4,7 +4,7 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.14  
+**Version:** 1.15  
 **Status:** Active Development  
 **Established:** 2026-12-04  
 **Last Updated:** 2026-12-17
@@ -135,9 +135,11 @@ The Community Guidelines and Accessibility Policy (SOLAV-012), Version 1.1, was 
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.15 | 17 December 2026 | Restored the distinct 1.11 revision-history entry for the adoption and initial publication of SOLAV-011, preserving the document register's sequential history. |
 | 1.14 | 17 December 2026 | Recorded the SOLAV-012 v1.1 editorial amendment and synchronized its current edition in the public inventory and status narrative. |
 | 1.13 | 17 December 2026 | Reconciled inventory version fields with the authoritative current editions of SOLAV-003, SOLAV-005, and SOLAV-006 after cross-reference maintenance; corrected the SOLAV-003 version narrative. No substantive policy requirements were changed by this register correction. |
 | 1.12 | 17 December 2026 | Recorded SOLAV-012 v1.0 as adopted; updated SOLAV-011 to v1.1 and SOLAV-003, SOLAV-005, and SOLAV-006 to their current cross-reference editions; synchronized the public policy index and current-status narrative. |
+| 1.11 | 17 December 2026 | Added SOLAV-011 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and recorded its effective date and scope. |
 | 1.10 | 16 December 2026 | Updated SOLAV-003 to Version 1.2 to align its supporting-policy references with SOLAV-009 and amended SOLAV-010; synchronized the public index and status narrative. No change was made to the Framework's research model or substantive scope. |
 | 1.9 | 16 December 2026 | Recorded SOLAV-009 v1.0 as adopted; amended SOLAV-010 to v1.1; synchronized SOLAV-005 through SOLAV-008 to v1.1 for editorial cross-reference corrections; and updated the public status narrative and links. SOLAV-009 adoption does not authorize or activate financial activity. |
 | 1.8 | 16 December 2026 | Recorded SOLAV-008 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, clarified free reading access versus public reuse licensing, and synchronized the public status narrative; prior adoptions remain recorded in preceding editions. |
