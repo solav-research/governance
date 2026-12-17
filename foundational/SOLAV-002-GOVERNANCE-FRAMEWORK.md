@@ -1299,7 +1299,7 @@ Participants shall not be penalized merely for expressing a reasoned disagreemen
 
 Consultation channels may be subject to proportionate moderation and reasonable safeguards against abuse, spam, impersonation, and disclosure of private or confidential information.
 
-Personal information and sensitive submissions shall be handled according to the applicable privacy and data stewardship policies. The detailed community-conduct, inclusive-participation, and accessibility standards are established in SOLAV-012 — Community Guidelines and Accessibility Policy.
+Personal information and sensitive submissions shall be handled according to the applicable privacy and data stewardship policies. The detailed community-conduct, inclusive-participation, and accessibility standards are established in [SOLAV-012 — Community Guidelines and Accessibility Policy](../policies/SOLAV-012-COMMUNITY-GUIDELINES-AND-ACCESSIBILITY-POLICY.md).
 
 ## 8.10. Documentation and Continuous Engagement
 
@@ -2791,13 +2791,13 @@ However, anonymity may limit the ability to request clarification, obtain suppor
 
 No individual shall be required to disclose unnecessary personal information merely to raise a legitimate concern.
 
-Formal complaints, appeals, and scholarly-record concerns shall be submitted and handled in accordance with SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy. The currently designated public complaint-intake route is **solav.complaints@tuta.io**, as identified in SOLAV-011 and the public governance information.
+Formal complaints, appeals, and scholarly-record concerns shall be submitted and handled in accordance with [SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy](../policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md) The currently designated public complaint-intake route is **solav.complaints@tuta.io**, as identified in SOLAV-011 and the public governance information.
 
 A complaint concerning the Founder shall not disclose its substance or identifying details through the public mailbox. It shall instead be directed privately to a non-conflicted founding coordinator through an existing direct private contact route. Where no suitable private route is available, the public mailbox may be used only to request instructions for private submission, without disclosing the substance of the matter or identifying details. A person who is the subject of a complaint, or who has a material conflict of interest, shall not control its handling or outcome.
 
 Where a complaint concerns another coordinator or the person ordinarily responsible for receiving or handling it, the matter shall be routed to an appropriately authorized, non-conflicted individual under SOLAV-011. If no suitable arrangement can be secured, the relevant procedural limitations shall be addressed under that Policy.
 
-A public GitHub issue, public comment, or other public post shall not be used to disclose confidential allegations, personal data, or supporting evidence. A public channel may be used only to request private submission instructions where no suitable private route is available, without disclosing the substance of the matter or identifying details.
+A publicly visible discussion or posting channel, including a public GitHub issue, public comment, social-media post, or other public post, shall not be used to disclose confidential allegations, personal data, or supporting evidence. Such public discussion channels may be used only to request private submission instructions where no suitable private route is available, without disclosing the substance of the matter or identifying details. This restriction does not apply to the designated complaints email used for confidential intake under SOLAV-011.
 
 The detailed intake, routing, confidentiality, response, and appeal procedures are established in SOLAV-011 and shall be applied consistently with SOLAV-010 and the other relevant policies.
 
@@ -3367,6 +3367,7 @@ This section shall be interpreted in a manner that enables responsible developme
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.2 | 17 December 2026 | Clarified that the designated complaints email is distinct from publicly visible discussion and posting channels, and added direct links to SOLAV-011 and SOLAV-012 at the relevant governance provisions. This editorial clarification does not change the adopted complaint, appeal, accessibility, decision-making, or founder-safeguard requirements. |
 | 1.1 | 17 December 2026 | Editorial and procedural alignment with SOLAV-011 and SOLAV-012: clarified the current public complaints intake route and confidential fallback routing; aligned complaint-related reconsideration with the specific appeal grounds and process in SOLAV-011; and added a supporting reference to SOLAV-012 for community conduct and accessibility. The amendment does not change governance decision rights, delegated authority, or the founder safeguards. |
 | 1.0 | 11 December 2026 | First formally adopted edition of the SOLAV Governance Framework. |
 
@@ -3375,7 +3376,7 @@ This section shall be interpreted in a manner that enables responsible developme
 - Document ID: SOLAV-002
 - Document Type: Governance Framework
 - Classification: PUBLIC
-- Version: 1.1
+- Version: 1.2
 - Status: APPROVED / ADOPTED
 - Substantive Review: Completed
 - Original Adoption Date: 11 December 2026
