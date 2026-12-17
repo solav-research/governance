@@ -2,11 +2,11 @@
 
 **Document ID:** SOLAV-005  
 **Document Type:** Editorial and Peer Review Policy  
-**Version:** 1.1  
+**Version:** 1.2  
 **Status:** APPROVED / ADOPTED  
 **Classification:** PUBLIC  
 **Prepared:** 16 December 2026  
-**Last Updated:** 16 December 2026
+**Last Updated:** 17 December 2026
 **Adoption Date:** 16 December 2026  
 **Effective Date:** 16 December 2026  
 **Approval Authority:** Founder & Initial Initiative Coordinator, following consideration of the relevant founding-coordinator views
@@ -67,6 +67,7 @@ It shall also be applied consistently with the relevant requirements of:
 - SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy.
 - SOLAV-010 — Privacy and Data Stewardship Policy.
 - SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy.
+- SOLAV-012 — Community Guidelines and Accessibility Policy, concerning respectful conduct, scholarly disagreement, inclusive participation, and accessible communication in SOLAV-related activities.
 
 The existence of this Policy does not activate any submission, editorial, or peer-review service. Operational readiness remains subject to SOLAV-004 and the applicable governance and privacy requirements.
 
@@ -705,6 +706,7 @@ The adoption or amendment of this Policy shall not by itself open submissions or
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.2 | 17 December 2026 | Added SOLAV-012 as a related policy for community conduct, intellectual freedom, inclusive participation, and accessible communication; no change to the editorial or peer-review requirements. |
 | 1.1 | 16 December 2026 | Synchronized SOLAV-006, SOLAV-007, and SOLAV-009 reference statuses with their adoption; no substantive change to editorial requirements. |
 | 1.0 | 16 December 2026 | First formally adopted edition. Establishes case-specific editorial responsibility, reviewer selection and conduct, single-anonymized review, conflict safeguards, editorial decisions, confidentiality, responsible AI use, and explicit notice that SOLAV outcomes do not determine decisions by external journals or publishers. |
 
