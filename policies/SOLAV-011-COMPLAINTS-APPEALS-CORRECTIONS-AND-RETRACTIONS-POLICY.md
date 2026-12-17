@@ -2,7 +2,7 @@
 
 **Document ID:** SOLAV-011  
 **Document Type:** Complaints, Appeals, Corrections and Retractions Policy  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** APPROVED / ADOPTED  
 **Classification:** PUBLIC  
 **Prepared:** 17 December 2026  
@@ -63,6 +63,7 @@ This Policy shall be applied consistently with:
 - SOLAV-008 — Copyright, Licensing and Reuse Policy.
 - SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy.
 - SOLAV-010 — Privacy and Data Stewardship Policy.
+- SOLAV-012 — Community Guidelines and Accessibility Policy, which establishes the community-conduct and accessibility standards relevant to certain complaints and procedural concerns.
 
 Where a matter principally concerns research integrity, authorship, copyright, conflicts of interest, privacy, or another separately governed subject, the relevant policy shall be applied together with this Policy. This Policy establishes the procedural route; it does not replace the substantive standards in those documents.
 
@@ -393,6 +394,7 @@ Amendments shall follow the adopted governance and document-control procedures. 
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.1 | 17 December 2026 | Added SOLAV-012 as a direct cross-reference for complaints and concerns involving community conduct and accessibility; no change to complaint, appeal, correction, or retraction procedures. |
 | 1.0 | 17 December 2026 | First adopted edition establishing the public procedure for complaints, appeals, corrections, expressions of concern, and retractions. |
 
 ## 18. Professional Reference Framework
