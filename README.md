@@ -34,6 +34,7 @@ SOLAV-003 defines the independent assessment model, separates private assessment
 | [SOLAV-008 · Copyright, Licensing and Reuse Policy](policies/SOLAV-008-COPYRIGHT-LICENSING-AND-REUSE-POLICY.md) | v1.1 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-009 · Conflicts of Interest, Funding and Transparency Policy](policies/SOLAV-009-CONFLICTS-OF-INTEREST-FUNDING-AND-TRANSPARENCY-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-010 · Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | v1.1 · Original adoption 14 Dec; amendment effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-011 · Complaints, Appeals, Corrections and Retractions Policy](policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md) | v1.0 · Effective 17 Dec 2026 | ✓ APPROVED / ADOPTED |
 
 SOLAV-004 defines eligibility, operational readiness, official opening announcements, assessment stages, author responses, outcomes, and withdrawal. Its adoption does not open submissions.
 
@@ -47,6 +48,8 @@ SOLAV-008 distinguishes copyright ownership, permission for private assessment, 
 
 SOLAV-009 establishes conflict disclosure and management, research funding transparency, donor confidentiality, in-kind support and asset custody safeguards, and controls for reimbursements and personal benefits. Its adoption does not authorize fundraising or financial transactions. SOLAV-010 v1.1 adds explicit safeguards for confidential internal and financial records and a careful process for external requests, while acknowledging the limits of SOLAV's control over independent service providers. Neither policy promises absolute immunity from valid mandatory processes or provider-level disclosure.
 
+SOLAV-011 establishes a fair, conflict-aware process for complaints and appeals, and for correcting the scholarly record through correction notices, expressions of concern, or retractions where justified. It distinguishes an allegation from a finding, an appeal from ordinary scholarly disagreement, and correction from retraction. Its time targets are proportionate SOLAV operating targets and are not represented as deadlines mandated by COPE.
+
 SOLAV-005 through SOLAV-008 were updated to v1.1 solely to synchronize adopted-policy cross-references; their substantive requirements remain unchanged.
 
 ## Current operational notice
@@ -57,9 +60,11 @@ No submission window is currently active. Formal submissions may be accepted onl
 
 SOLAV's role is limited to research assessment and any separate decision to publish through SOLAV itself. It does not submit, forward, refer, recommend, broker, negotiate, or communicate with external publishers or other organizations on an author's behalf.
 
-## Complaints and appeals
+## Complaints, appeals and scholarly-record concerns
 
-For complaints or appeals concerning SOLAV's activities, governance, or procedures, contact **solav.complaints@tuta.io**.
+The adopted [SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy](policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md) governs complaints and appeals concerning SOLAV, as well as requests to correct or retract work released through the initiative.
+
+For complaints, appeals, or scholarly-record concerns, contact **solav.complaints@tuta.io**. The Policy's response periods are internal service targets, not guaranteed deadlines. Its adoption does not establish a permanent investigative office or guarantee that every matter can be investigated regardless of available capacity.
 
 <details>
   <summary>Confidentiality, conflicts, and security reporting</summary>
