@@ -2,11 +2,11 @@
 
 **Document ID:** SOLAV-003  
 **Document Type:** Foundational Research and Scholarly Communication Framework  
-**Version:** 1.2  
+**Version:** 1.3  
 **Status:** APPROVED / ADOPTED  
 **Classification:** PUBLIC  
 **Prepared:** 15 December 2026  
-**Last Updated:** 16 December 2026  
+**Last Updated:** 17 December 2026  
 **Adoption Date:** 15 December 2026  
 **Effective Date:** 15 December 2026  
 **Amendment Adoption Date:** 16 December 2026  
@@ -584,6 +584,8 @@ This Framework shall be implemented and interpreted together with the following 
 - **SOLAV-008 — Copyright, Licensing and Reuse Policy:** Copyright, assessment permissions, public release rights, licensing, and reuse.
 - **SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy:** Relevant interests, research funding, material support, conflicts, and financial transparency.
 - **SOLAV-010 — Privacy and Data Stewardship Policy:** Personal information, confidential records, access, security, retention, external requests, and data stewardship.
+- **SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy:** Complaints, appeals, and procedures for correcting or retracting released scholarly work.
+- **SOLAV-012 — Community Guidelines and Accessibility Policy:** Community conduct, intellectual freedom, inclusive participation, and accessible communication and information.
 
 Where a detailed policy establishes operational requirements, it shall implement this Framework without contradicting its principles or the adopted foundational documents.
 
@@ -599,9 +601,9 @@ Any material change to the initiative's fundamental commitment to independent, a
 
 | Version | Date | Revision |
 |---|---|---|
-| 1.1 | 16 December 2026 | Clarified SOLAV's role as limited to independent assessment and any separate SOLAV publication; removed external dossier-transfer and referral functions; established that authors alone control any independent external sharing; disclaimed external agency, brokerage, recommendation, and unestablished third-party relationships. |
+| 1.3 | 17 December 2026 | Added SOLAV-011 and SOLAV-012 to the supporting-policy framework to reflect the completed policy sequence and clarify the relationship between the research framework, complaints and scholarly-record procedures, community conduct, and accessibility. This is a cross-reference update and does not change the Framework's research model or substantive scope. |
 | 1.2 | 16 December 2026 | Added the adopted SOLAV-009 reference to the supporting-policy framework and clarified that future financial or material support must follow its safeguards; expanded the SOLAV-010 description to include external requests. The cross-reference alignment does not change the Framework's substantive scope. |
-| 1.1 (editorial maintenance) | 16 December 2026 | Updated forward-looking references after adoption of SOLAV-005 and SOLAV-007; clarified materiality-based AI disclosure examples; and distinguished free public reading access from a separate public reuse license following adoption of SOLAV-008. These clarifications preserve the Framework's existing scope and authority. |
+| 1.1 | 16 December 2026 | Clarified SOLAV's role as limited to independent assessment and any separate SOLAV publication; removed external dossier-transfer and referral functions; established that authors alone control any independent external sharing; disclaimed external agency, brokerage, recommendation, and unestablished third-party relationships. Also updated supporting references after adoption of SOLAV-005 and SOLAV-007, clarified materiality-based AI disclosure examples, and distinguished free public reading access from a separate public reuse license following adoption of SOLAV-008. These editorial clarifications preserve the Framework's existing scope and authority. |
 | 1.0 | 15 December 2026 | Initial version, unanimously approved by the founding coordinators and formally adopted for public release under its then-current identifier. |
 
 ---
