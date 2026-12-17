@@ -4,10 +4,10 @@
 ## Document Register
 
 **Document ID:** SOLAV-DR-001  
-**Version:** 1.10  
+**Version:** 1.11  
 **Status:** Active Development  
 **Established:** 2026-12-04  
-**Last Updated:** 2026-12-16
+**Last Updated:** 2026-12-17
 
 ---
 
@@ -55,7 +55,7 @@ A document shall not be considered an adopted policy merely because it appears i
 | SOLAV-008 | [Copyright, Licensing and Reuse Policy](policies/SOLAV-008-COPYRIGHT-LICENSING-AND-REUSE-POLICY.md) | 1.1 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-009 | [Conflicts of Interest, Funding and Transparency Policy](policies/SOLAV-009-CONFLICTS-OF-INTEREST-FUNDING-AND-TRANSPARENCY-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-16 |
 | SOLAV-010 | [Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | 1.1 | APPROVED / ADOPTED | Original adoption 2026-12-14; amendment adopted and effective 2026-12-16 |
-| SOLAV-011 | Complaints, Appeals, Corrections and Retractions Policy | — | PLANNED | — |
+| SOLAV-011 | [Complaints, Appeals, Corrections and Retractions Policy](policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md) | 1.0 | APPROVED / ADOPTED | 2026-12-17 |
 | SOLAV-012 | Community Guidelines and Accessibility Policy | — | PLANNED | — |
 
 ## 6. Development Principles
@@ -127,10 +127,13 @@ The Conflicts of Interest, Funding and Transparency Policy (SOLAV-009), Version 
 
 SOLAV-005, SOLAV-006, SOLAV-007, and SOLAV-008 were updated to Version 1.1 on 16 December 2026 solely to synchronize cross-references with the adopted policy sequence. These editorial updates did not change their substantive requirements.
 
+The Complaints, Appeals, Corrections and Retractions Policy (SOLAV-011), Version 1.0, was adopted and became effective on 17 December 2026. It establishes a conflict-aware route for complaints and appeals, proportionate internal service targets, and procedures for correction notices, expressions of concern, and retractions. Its time targets are SOLAV operating targets rather than COPE-mandated deadlines or guaranteed response periods. Its adoption does not establish a permanent complaints office, standing investigative panel, or guaranteed investigation capacity.
+
 ## 9. Revision History
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.11 | 17 December 2026 | Added SOLAV-011 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, and recorded its effective date and scope. |
 | 1.10 | 16 December 2026 | Updated SOLAV-003 to Version 1.2 to align its supporting-policy references with SOLAV-009 and amended SOLAV-010; synchronized the public index and status narrative. No change was made to the Framework's research model or substantive scope. |
 | 1.9 | 16 December 2026 | Recorded SOLAV-009 v1.0 as adopted; amended SOLAV-010 to v1.1; synchronized SOLAV-005 through SOLAV-008 to v1.1 for editorial cross-reference corrections; and updated the public status narrative and links. SOLAV-009 adoption does not authorize or activate financial activity. |
 | 1.8 | 16 December 2026 | Recorded SOLAV-008 Version 1.0 as APPROVED / ADOPTED, linked its authoritative policy, clarified free reading access versus public reuse licensing, and synchronized the public status narrative; prior adoptions remain recorded in preceding editions. |
