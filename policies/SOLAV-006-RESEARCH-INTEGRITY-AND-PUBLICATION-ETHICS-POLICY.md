@@ -2,11 +2,11 @@
 
 **Document ID:** SOLAV-006  
 **Document Type:** Research Integrity and Publication Ethics Policy  
-**Version:** 1.1  
+**Version:** 1.2  
 **Status:** APPROVED / ADOPTED  
 **Classification:** PUBLIC  
 **Prepared:** 16 December 2026  
-**Last Updated:** 16 December 2026
+**Last Updated:** 17 December 2026
 **Adoption Date:** 16 December 2026  
 **Effective Date:** 16 December 2026  
 **Approval Authority:** Founder & Initial Initiative Coordinator, following consideration of relevant founding-coordinator feedback
@@ -66,6 +66,7 @@ It shall be read together with:
 - **SOLAV-009 — Conflicts of Interest, Funding and Transparency Policy**, concerning disclosures and management of relevant interests.
 - **SOLAV-010 — Privacy and Data Stewardship Policy**, concerning personal information, confidentiality, access, retention, and disclosure.
 - **SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy**, which is intended to establish the detailed operational procedures for complaints and changes to the scholarly record.
+- **SOLAV-012 — Community Guidelines and Accessibility Policy**, concerning respectful conduct, protection of good-faith scholarly disagreement, inclusive participation, and accessible communication in SOLAV activities.
 
 Where a concern primarily concerns authorship, copyright, conflicts of interest, privacy, or another separately governed matter, the relevant policy shall apply alongside this Policy.
 
@@ -641,6 +642,7 @@ The adoption of this Policy shall not by itself open submissions, expand SOLAV's
 
 | Version | Date | Revision |
 |---|---|---|
+| 1.2 | 17 December 2026 | Added SOLAV-012 as a complementary reference for conduct and inclusive participation in SOLAV-related activities; no change to the substantive research-integrity requirements. |
 | 1.1 | 16 December 2026 | Synchronized SOLAV-007 and SOLAV-009 reference statuses with their adoption; no substantive change to research-integrity requirements. |
 | 1.0 | 16 December 2026 | First formally adopted edition. Establishes research integrity and publication ethics requirements, fair handling of integrity concerns, an evidential threshold distinguishing misconduct from honest error, and capacity-based limits on SOLAV's actions. |
 
