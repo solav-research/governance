@@ -19,7 +19,7 @@ SOLAV is an independent, non-commercial initiative advancing open research and s
 |---|---|---|
 | [SOLAV-001 · Founding Charter](foundational/SOLAV-001-FOUNDING-CHARTER.md) | v1.0 · Effective 11 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-002 · Governance Framework](foundational/SOLAV-002-GOVERNANCE-FRAMEWORK.md) | v1.0 · Effective 11 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-003 · Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | v1.2 · Original adoption 15 Dec; amendment adopted and effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-003 · Open Research and Scholarly Communication Framework](foundational/SOLAV-003-OPEN-RESEARCH-AND-SCHOLARLY-COMMUNICATION-FRAMEWORK.md) | v1.3 · Original adoption 15 Dec; amendment adopted and effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 
 SOLAV-003 defines the independent assessment model, separates private assessment from optional publication through SOLAV itself, protects reviewer confidentiality, and clarifies that SOLAV has no external agency, referral, brokerage, or representation role. Its v1.2 edition synchronizes supporting-policy references with SOLAV-009 and SOLAV-010 without changing the Framework's substantive scope.
 
@@ -28,8 +28,8 @@ SOLAV-003 defines the independent assessment model, separates private assessment
 | Document | Current edition | Status |
 |---|---|---|
 | [SOLAV-004 · Research Submission and Assessment Policy](policies/SOLAV-004-RESEARCH-SUBMISSION-AND-ASSESSMENT-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-005 · Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | v1.1 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-006 · Research Integrity and Publication Ethics Policy](policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | v1.1 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-005 · Editorial and Peer Review Policy](policies/SOLAV-005-EDITORIAL-AND-PEER-REVIEW-POLICY.md) | v1.2 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-006 · Research Integrity and Publication Ethics Policy](policies/SOLAV-006-RESEARCH-INTEGRITY-AND-PUBLICATION-ETHICS-POLICY.md) | v1.2 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-007 · Authorship, Contributions and AI Use Policy](policies/SOLAV-007-AUTHORSHIP-CONTRIBUTIONS-AND-AI-USE-POLICY.md) | v1.1 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-008 · Copyright, Licensing and Reuse Policy](policies/SOLAV-008-COPYRIGHT-LICENSING-AND-REUSE-POLICY.md) | v1.1 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-009 · Conflicts of Interest, Funding and Transparency Policy](policies/SOLAV-009-CONFLICTS-OF-INTEREST-FUNDING-AND-TRANSPARENCY-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
@@ -53,7 +53,7 @@ SOLAV-011 v1.1 establishes a fair, conflict-aware process for complaints and app
 
 SOLAV-012 v1.0 sets standards for respectful participation and responsible conduct, protects reasoned scholarly criticism and disagreement, and guides the preparation of accessible information and documents. It applies to SOLAV-related activities and integrates accessibility and inclusive participation into existing governance responsibilities.
 
-SOLAV-005 through SOLAV-008 were updated to v1.1 solely to synchronize adopted-policy cross-references; their substantive requirements remain unchanged.
+SOLAV-005 through SOLAV-008 received v1.1 editorial cross-reference updates on 16 December 2026. On 17 December, SOLAV-003 v1.3 and SOLAV-005 and SOLAV-006 v1.2 received further supporting-policy cross-reference updates, and SOLAV-011 v1.1 was aligned with SOLAV-012. These updates do not change the substantive requirements of the affected policies.
 
 ## Current operational notice
 
