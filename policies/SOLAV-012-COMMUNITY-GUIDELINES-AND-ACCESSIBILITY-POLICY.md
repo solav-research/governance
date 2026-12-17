@@ -2,7 +2,7 @@
 
 **Document ID:** SOLAV-012  
 **Document Type:** Community Guidelines and Accessibility Policy  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** APPROVED / ADOPTED  
 **Classification:** PUBLIC  
 **Prepared:** 17 December 2026  
@@ -207,11 +207,13 @@ The allocation and limits of such responsibilities shall remain governed by SOLA
 Where conduct appears inconsistent with this Policy, an appropriately authorized and non-conflicted individual may consider measures proportionate to the circumstances, including:
 
 - A private reminder or clarification of the applicable standards.
-- A request to correct, clarify, or remove inappropriate material within the scope of SOLAV's control.
+- A request to correct or clarify inappropriate communications or non-scholarly material, or to restrict or remove such material where justified.
 - Appropriate restrictions on participation in a particular activity where justified.
 - Review, adjustment, or withdrawal of an assigned responsibility or access permission through the applicable governance procedures.
 
 The selection of any measure shall take account of the seriousness and context of the conduct, relevant evidence, the opportunity for an appropriate response, and the need to protect affected individuals.
+
+Any measure affecting a publicly released scholarly work, its full text, or its bibliographic record shall be handled under SOLAV-011 and the relevant research-integrity requirements. Community-conduct procedures shall not be used to bypass scholarly-record correction, expression-of-concern, retraction, privacy, or applicable record-preservation requirements.
 
 Material decisions shall be handled consistently with the applicable conflict-of-interest, accountability, confidentiality, and recordkeeping requirements.
 
@@ -404,7 +406,14 @@ Amendments shall follow SOLAV-002 and the adopted document-control procedures.
 
 Any revised edition shall identify its version, approval status, adoption date, effective date, and material changes.
 
-## 12. Professional Reference Framework
+## 12. Revision History
+
+| Version | Date | Revision |
+|---|---|---|
+| 1.1 | 17 December 2026 | Added the revision-history record and clarified that conduct-related measures concerning non-scholarly material do not replace or bypass the correction, retraction, privacy, or scholarly-record preservation procedures in SOLAV-011 and related policies. |
+| 1.0 | 17 December 2026 | First adopted edition establishing community-conduct standards and practical principles for accessibility, inclusive participation, and accessible information. |
+
+## 13. Professional Reference Framework
 
 The following materials informed the development of this Policy. They are professional reference resources used according to their relevance and scope; their inclusion does not imply membership, certification, accreditation, endorsement, or wholesale adoption of another organization's framework.
 
