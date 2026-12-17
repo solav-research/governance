@@ -34,7 +34,8 @@ SOLAV-003 defines the independent assessment model, separates private assessment
 | [SOLAV-008 · Copyright, Licensing and Reuse Policy](policies/SOLAV-008-COPYRIGHT-LICENSING-AND-REUSE-POLICY.md) | v1.1 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-009 · Conflicts of Interest, Funding and Transparency Policy](policies/SOLAV-009-CONFLICTS-OF-INTEREST-FUNDING-AND-TRANSPARENCY-POLICY.md) | v1.0 · Effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
 | [SOLAV-010 · Privacy and Data Stewardship Policy](policies/SOLAV-010-PRIVACY-AND-DATA-STEWARDSHIP-POLICY.md) | v1.1 · Original adoption 14 Dec; amendment effective 16 Dec 2026 | ✓ APPROVED / ADOPTED |
-| [SOLAV-011 · Complaints, Appeals, Corrections and Retractions Policy](policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md) | v1.0 · Effective 17 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-011 · Complaints, Appeals, Corrections and Retractions Policy](policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md) | v1.1 · Effective 17 Dec 2026 | ✓ APPROVED / ADOPTED |
+| [SOLAV-012 · Community Guidelines and Accessibility Policy](policies/SOLAV-012-COMMUNITY-GUIDELINES-AND-ACCESSIBILITY-POLICY.md) | v1.0 · Effective 17 Dec 2026 | ✓ APPROVED / ADOPTED |
 
 SOLAV-004 defines eligibility, operational readiness, official opening announcements, assessment stages, author responses, outcomes, and withdrawal. Its adoption does not open submissions.
 
@@ -48,7 +49,9 @@ SOLAV-008 distinguishes copyright ownership, permission for private assessment, 
 
 SOLAV-009 establishes conflict disclosure and management, research funding transparency, donor confidentiality, in-kind support and asset custody safeguards, and controls for reimbursements and personal benefits. Its adoption does not authorize fundraising or financial transactions. SOLAV-010 v1.1 adds explicit safeguards for confidential internal and financial records and a careful process for external requests, while acknowledging the limits of SOLAV's control over independent service providers. Neither policy promises absolute immunity from valid mandatory processes or provider-level disclosure.
 
-SOLAV-011 establishes a fair, conflict-aware process for complaints and appeals, and for correcting the scholarly record through correction notices, expressions of concern, or retractions where justified. It distinguishes an allegation from a finding, an appeal from ordinary scholarly disagreement, and correction from retraction. Its time targets are proportionate SOLAV operating targets and are not represented as deadlines mandated by COPE.
+SOLAV-011 v1.1 establishes a fair, conflict-aware process for complaints and appeals, and for correcting the scholarly record through correction notices, expressions of concern, or retractions where justified. It distinguishes an allegation from a finding, an appeal from ordinary scholarly disagreement, and correction from retraction. Its 17 December cross-reference update links it to SOLAV-012 without changing its procedures. Its time targets are proportionate SOLAV operating targets and are not represented as deadlines mandated by COPE.
+
+SOLAV-012 v1.0 sets standards for respectful participation and responsible conduct, protects reasoned scholarly criticism and disagreement, and guides the preparation of accessible information and documents. It applies to SOLAV-related activities and integrates accessibility and inclusive participation into existing governance responsibilities.
 
 SOLAV-005 through SOLAV-008 were updated to v1.1 solely to synchronize adopted-policy cross-references; their substantive requirements remain unchanged.
 
@@ -83,6 +86,10 @@ For complaints, appeals, or scholarly-record concerns, contact **solav.complaint
 **[Open the Public Document Register](DOCUMENT-REGISTER.md)**
 
 The register identifies the status and development stage of the foundational documents and planned policy areas. It is the index for the public documentation set.
+
+## Community conduct and accessibility
+
+The adopted [SOLAV-012 — Community Guidelines and Accessibility Policy](policies/SOLAV-012-COMMUNITY-GUIDELINES-AND-ACCESSIBILITY-POLICY.md) sets expectations for respectful participation, protects scholarly disagreement, and establishes practical principles for accessible communication, documents, and inclusive participation.
 
 ## Documentation scope
 
