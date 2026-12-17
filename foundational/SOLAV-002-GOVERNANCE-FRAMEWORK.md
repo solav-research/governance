@@ -2794,7 +2794,7 @@ However, anonymity may limit the ability to request clarification, obtain suppor
 
 No individual shall be required to disclose unnecessary personal information merely to raise a legitimate concern.
 
-Formal complaints, appeals, and scholarly-record concerns shall be submitted and handled in accordance with [SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy](../policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md) The currently designated public complaint-intake route is **solav.complaints@tuta.io**, as identified in SOLAV-011 and the public governance information.
+Formal complaints, appeals, and scholarly-record concerns shall be submitted and handled in accordance with [SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy](../policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md). The currently designated public complaint-intake route is **solav.complaints@tuta.io**, as identified in SOLAV-011 and the public governance information.
 
 A complaint concerning the Founder shall not disclose its substance or identifying details through the public mailbox. It shall instead be directed privately to a non-conflicted founding coordinator through an existing direct private contact route. Where no suitable private route is available, the public mailbox may be used only to request instructions for private submission, without disclosing the substance of the matter or identifying details. A person who is the subject of a complaint, or who has a material conflict of interest, shall not control its handling or outcome.
 
@@ -2969,7 +2969,7 @@ The outcome should be communicated to the relevant individuals in an appropriate
 
 ## 14.11. Appeals and Reconsideration
 
-Individuals materially affected by the outcome of a formal complaint may seek an appeal or reconsideration in accordance with SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy.
+Individuals materially affected by the outcome of a formal complaint may seek an appeal or reconsideration in accordance with [SOLAV-011 — Complaints, Appeals, Corrections and Retractions Policy](../policies/SOLAV-011-COMPLAINTS-APPEALS-CORRECTIONS-AND-RETRACTIONS-POLICY.md).
 
 The eligible grounds for an appeal, its submission period, review arrangements, and possible outcomes shall be those established in SOLAV-011. These include a material procedural error that could have affected the outcome; relevant evidence that was available but was not reasonably considered; a material conflict of interest or failure to manage a disclosed conflict; a significant misapplication or misinterpretation of an applicable SOLAV policy; or a decision not reasonably supported by its stated reasons or the information available at the time.
 
